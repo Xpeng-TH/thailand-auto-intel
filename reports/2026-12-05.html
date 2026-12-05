@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>泰国汽车市场情报日报 2026-12-03</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f0f2f5; color: #333; }
+  .header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: white; padding: 28px 20px; text-align: center; }
+  .header h1 { font-size: 22px; font-weight: 700; margin-bottom: 6px; letter-spacing: 1px; }
+  .header .meta { font-size: 13px; opacity: 0.7; margin-bottom: 10px; line-height: 1.6; }
+  .rate-bar { display: inline-flex; align-items: center; gap: 16px; background: rgba(255,255,255,0.1); border-radius: 24px; padding: 8px 20px; margin-top: 6px; flex-wrap: wrap; justify-content: center; }
+  .rate-bar .rate-item { font-size: 14px; }
+  .rate-bar .rate-val { font-size: 18px; color: #ffd700; font-weight: 700; }
+  .rate-bar .rate-trend { font-size: 12px; }
+  .container { max-width: 920px; margin: 0 auto; padding: 20px 16px; }
+  .section { background: white; border-radius: 14px; margin-bottom: 18px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.07); }
+  .section-header { padding: 14px 22px; color: white; font-size: 15px; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+  .section-header.market { background: linear-gradient(90deg, #1565c0, #1a73e8); }
+  .section-header.competitor { background: linear-gradient(90deg, #e65100, #f57c00); }
+  .section-header.brand { background: linear-gradient(90deg, #1b5e20, #2e7d32); }
+  .section-body { padding: 18px 22px; }
+  .subsection { margin-bottom: 20px; }
+  .subsection:last-child { margin-bottom: 0; }
+  .subsection h3 { font-size: 12px; font-weight: 700; color: #888; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; padding-bottom: 6px; border-bottom: 1px solid #eee; }
+  ul { list-style: none; padding: 0; }
+  li { padding: 7px 0; font-size: 14px; line-height: 1.65; border-bottom: 1px solid #f5f5f5; display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  li:last-child { border-bottom: none; }
+  li .text { flex: 1; }
+  li a.src { color: #1a73e8; text-decoration: none; font-size: 11px; white-space: nowrap; background: #e8f0fe; padding: 2px 7px; border-radius: 10px; }
+  li a.src:hover { background: #c5d9fc; }
+  .highlight { background: #fff8e1; border-left: 3px solid #ffc107; padding: 8px 12px; border-radius: 0 6px 6px 0; margin-bottom: 6px; font-size: 14px; }
+  .note { background: #f5f5f5; border-left: 3px solid #9e9e9e; padding: 7px 11px; border-radius: 0 6px 6px 0; margin-bottom: 10px; font-size: 12px; color: #666; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 4px; }
+  th { background: #f8f9fa; padding: 9px 12px; text-align: left; font-weight: 700; color: #555; border-bottom: 2px solid #e0e0e0; font-size: 12px; }
+  td { padding: 9px 12px; border-bottom: 1px solid #f0f0f0; vertical-align: middle; }
+  tr:nth-child(even) td { background: #fcfcfd; }
+  tr:hover td { background: #fafafa; }
+  td a { color: #1a73e8; text-decoration: none; font-size: 11px; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; }
+  .badge-down { background: #fce4ec; color: #c62828; }
+  .badge-up { background: #e8f5e9; color: #2e7d32; }
+  .badge-new { background: #e3f2fd; color: #1565c0; }
+  .sentiment-box { background: #f1f8e9; border-left: 4px solid #66bb6a; padding: 14px 16px; border-radius: 0 8px 8px 0; font-size: 14px; line-height: 1.75; }
+  .sentiment-tag { display: inline-block; padding: 3px 10px; background: #c8e6c9; color: #2e7d32; border-radius: 12px; font-size: 12px; font-weight: 700; margin-bottom: 8px; }
+  .footer { text-align: center; font-size: 12px; color: #aaa; padding: 20px; line-height: 1.8; }
+  .stat-row { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+  .stat-card { flex: 1; min-width: 120px; background: #f8f9fa; border-radius: 10px; padding: 12px 14px; text-align: center; }
+  .stat-card .val { font-size: 22px; font-weight: 800; color: #1a73e8; }
+  .stat-card .lbl { font-size: 11px; color: #888; margin-top: 3px; }
+  .stat-card .chg { font-size: 12px; color: #2e7d32; font-weight: 600; }
+  .up { color: #2e7d32; } .down { color: #c62828; }
+  @media (max-width: 600px) { .container { padding: 10px; } table { font-size: 12px; } td, th { padding: 6px 8px; } .stat-card .val { font-size: 18px; } }
+  .badge-keep { background: #eceff1; color: #546e7a; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>🇹🇭 泰国汽车市场情报日报</h1>
+  <div class="meta">2026-12-05（曼谷时间）｜Motor Expo 2026 第 5 天（12/1–13）｜销量口径：陆运厅注册 11 月单月 52,850 辆、BEV 17,807 辆（33.69%）；1–11 月累计 659,237 辆、BEV 累计 201,624 辆（30.58%，首破 20 万）<br>来源：CAR250 / Autospinn / Autolife / Thansettakij ｜ 汇率：open.er-api.com 实时（12/5 UTC 00:02）</div>
+  <div class="rate-bar">
+    <div class="rate-item"><span class="rate-val">USD/CNY 6.6806</span> <span class="rate-trend">▲ +0.11%（12/4 基准 6.6735）</span></div>
+    <div class="rate-item"><span class="rate-val">USD/THB 33.9890</span> <span class="rate-trend">▲ +0.44%（12/4 基准 33.8395）</span></div>
+    <div class="rate-item"><span class="rate-val">THB/CNY 0.19655</span> <span class="rate-trend" style="color:#ff9090;">▼ -0.33%（12/4 基准 0.19721）</span></div>
+  </div>
+</div>
+<div class="container">
+
+  <div class="section">
+    <div class="section-header market">🔎 今日要点（12/5）</div>
+    <div class="section-body">
+      <ul>
+        <li><span class="text"><span class="badge badge-new">今日新增</span> <strong>11 月注册量落地：52,850 辆，BEV 17,807 辆、占比 33.69%——纯电连续第二个月站上三分之一。</strong>品牌榜 TOYOTA 16,081 / HONDA 6,062 / BYD 5,074 / ISUZU 3,970 / OMODA&amp;JAECOO 3,081 / MG 2,260；<strong>XPENG 636 辆位列第 16</strong>。动力结构：BEV 33.69%、HEV 24.59%、柴油 24.16%、汽油 11.35%、PHEV 6.13%。<strong>含义：11 月大盘 52,850 辆与 10 月 53,750 辆基本持平，但纯电份额从 33.08% 微升至 33.69%——增量不再来自大盘扩张，而是从柴油（24.16%）与汽油（11.35%）手里持续切。</strong></span><a class="src" href="https://www.car250.com/new-11-2026-2.html" target="_blank">CAR250 12/3（11 月注册）</a></li>
+        <li><span class="text"><span class="badge badge-new">今日新增</span> <strong>累计口径首破 20 万：1–11 月 BEV 累计 201,624 辆（30.58%），比 1–10 月的 183,817 辆净增 17,807 辆；全市场累计 659,237 辆。</strong>这是泰国纯电年度累计第一次跨过 20 万辆门槛，也是 2026 年最硬的一组产业数据——<strong>它同时是财政部「本地化换税率」政策的成绩单与压力源：市场已经够大，下一阶段的分配规则必然向本地生产倾斜。</strong></span><a class="src" href="https://www.car250.com/new-11-2026-2.html" target="_blank">CAR250 12/3</a> <a class="src" href="https://www.car250.com/10-2569-th-11.html" target="_blank">CAR250（1–10 月累计）</a></li>
+        <li><span class="text"><span class="badge badge-new">今日新增</span> <strong>2027/1/1 起的 35% 进口 EV 税已进入「抢购倒计时」叙事：SCB EIC 测算新税制将把约 5.1 万辆购车需求前移至 2026 年 Q4–2027 年初。</strong>新税制按本地化比例分 3 档（Tier）计征，进口整车（CBU）落到 35% 档。<strong>对我方：Q4 是「末班车需求」与「明年涨价预期」同时存在的窗口，展厅话术应把「现在的价格是税前价格」讲清楚——这不是促销，是时间差。</strong></span><a class="src" href="https://news.google.com/rss/search?q=%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B5%20EV%2035%25%20when:14d&hl=th&gl=TH&ceid=TH:th" target="_blank">Thansettakij 12/3 / SCB EIC（标题级）</a></li>
+        <li><span class="text"><span class="badge badge-new">今日新增</span> <strong>需求侧再添一把火：财政部 3 项措施推动「旧车换新车」，目标 20 万辆，单车补贴最高 80,000 泰铢（含 EV 摩托车）。</strong>这是继 35% 进口税之后同一个月出台的刺激政策——<strong>一手加税、一手补贴，政策组合的真实意图是「换掉老车、买本地造的车」。</strong>对我方：以旧换新的 8 万额度对 89.9 万起的 L03 相当于 9% 折扣，是可量化的成交工具，应比「赠送充电桩」更优先讲。</span><a class="src" href="https://news.google.com/rss/search?q=Thailand%20vehicle%20trade-in%20incentive%20200%2C000&hl=en&gl=US&ceid=US:en" target="_blank">Reuters 12/1 / ThaiRath 12/3（标题级）</a></li>
+        <li><span class="text"><span class="badge badge-new">今日新增</span> <strong>我方 11 月品牌注册 636 辆，首次实现三车型结构：L03 291 辆 + G6 196 辆 + X9 149 辆。</strong>L03 自 8 月上市后第一次在陆运厅口径显形即成为品牌第一——<strong>这解掉了 10 月「仅靠 G6+X9 两款车」的单点风险，但同时把品牌总量压在 636 辆：三款车分摊后单车月均 212 辆，正落在 Toyota 所说「80 多款车、单车月均 200 辆」的行业均值线上。</strong></span><a class="src" href="https://www.car250.com/new-11-2026-2.html" target="_blank">CAR250 12/3</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header market">📊 一、行情监测</div>
+    <div class="section-body">
+
+      <div class="subsection">
+        <h3>市场数据看板（11 月单月 + 1–11 月累计，陆运厅注册口径）</h3>
+        <div class="stat-row">
+          <div class="stat-card"><div class="val">52,850</div><div class="lbl">11月注册量（辆）</div><div class="chg">BEV 占 33.69%</div></div>
+          <div class="stat-card"><div class="val">17,807</div><div class="lbl">11月 BEV 注册量（辆）</div><div class="chg">占当月 33.69%</div></div>
+          <div class="stat-card"><div class="val">201,624</div><div class="lbl">1–11月 BEV 累计（辆）</div><div class="chg">占比 30.58%，首破 20 万</div></div>
+          <div class="stat-card"><div class="val">659,237</div><div class="lbl">1–11月累计注册量（辆）</div><div class="chg">รย.1–3 合计</div></div>
+        </div>
+        <div class="note">数据源：陆运厅（กรมการขนส่งทางบก）注册口径，CAR250 12/3 发布。11 月单月 52,850 辆 = รย.1 乘用车 + รย.2 十座以上 + รย.3 皮卡/货车；燃料分项 BEV 17,807 辆（33.69%）、HEV 12,997 辆（24.59%）、柴油 12,768 辆（24.16%）、汽油 6,001 辆（11.35%）、PHEV 3,241 辆（6.13%）。累计 659,237 辆 = 1–10 月 606,387 辆 + 11 月 52,850 辆；BEV 累计 201,624 辆 = 183,817 辆 + 17,807 辆。与 ส.อ.ท. 批发口径（1–10 月 572,353 辆）不可混算。</div>
+      </div>
+      </div>
+
+      <div class="subsection">
+        <h3>市场动态</h3>
+        <ul>
+          <li><span class="text"><span class="badge badge-new">今日新增</span> <strong>11 月车型榜：TOYOTA HILUX 4,808 / YARIS ATIV 4,384 / ISUZU D-MAX 3,306 / YARIS CROSS 2,479 / BYD ATTO 3 1,700（第 5）。</strong>纯电车型在 TOP20 里已占 8 席：ATTO 3 1,700、JAECOO 5 EV 1,569、MG URBAN 1,156、JAECOO 6T REEV 1,041、GEELY EX2 967、CHERY Q 918、BYD DOLPHIN 854、MG S5 EV 674。<strong>结构信号：皮卡仍是绝对销量基本盘（Hilux+D-MAX 合计 8,114 辆），但纯电已经能在乘用车榜里成串出现——「皮卡守、乘用攻」是明年税改下最可能的攻防线。</strong></span><a class="src" href="https://www.car250.com/new-11-2026-2.html" target="_blank">CAR250 12/3</a></li>
+          <li><span class="text"><span class="badge badge-new">今日新增</span> <strong>纯电份额的抬升路径已经很清楚：10 月 33.08% → 11 月 33.69%，而柴油从年初的累计 28.50% 一路被压缩到单月 24.16%。</strong>同期 HEV 单月 24.59% 反而略高于柴油——<strong>在泰国，纯电的第一个真正替代对象是柴油乘用车/皮卡，而不是混动。</strong>对我方：以旧换新的目标客群里，柴油皮卡车主占比最高，8 万补贴 + 家充条件是唯一能打动他们的组合。</span><a class="src" href="https://www.car250.com/new-11-2026-2.html" target="_blank">CAR250 12/3</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>龙头失速是今年最重要的结构信号：大盘 +16%，Toyota 仅 189,000 辆（+2%）。</strong>Toyota 自己把增量归给「BEV 与中系品牌的增长」，并承认在 7 个主力细分仍守第一。<strong>换算一下：大盘 1–10 月净增 77,000 辆，Toyota 只贡献 3,000 辆——剩下 74,000 辆几乎全部来自 BEV 与中系。</strong>这意味着价格与产品叙事的主动权已经转移，日系的应对（HEV 扩线、全球首发放泰国、锁价不降价）都是守势动作。</span><a class="src" href="https://www.autospinn.com/2026/12/toyota-toyota-concerned-over-flood-of-vehicle-imports-and-weak-pickup-demand-153877" target="_blank">Autospinn 12/4</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>动力结构：xEV 累计 329,000 辆（+48%），其中 BEV 185,000 辆（+95%）、HEV 126,000 辆（+10%）。</strong>BEV 增速是 HEV 的 9.5 倍，但 HEV 的绝对基数仍有 12.6 万辆——<strong>「混动是过渡」在泰国只成立了一半：BEV 抢的是 ICE 的份额，不是 HEV 的份额。</strong>对我方的含义：把 HEV 用户当作转化对象，比把油车用户当转化对象更现实，话术应是「你家充条件够不够」而非「油车有多落后」。</span><a class="src" href="https://www.autospinn.com/2026/12/toyota-toyota-concerned-over-flood-of-vehicle-imports-and-weak-pickup-demand-153877" target="_blank">Autospinn 12/4</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>进口结构三年跳升：CBU 占比 4–6%（2023）→ 12%（2024）→ 16%（2025）→ 23%（2026）。</strong>Toyota 明确说这部分「对泰国经济的附加价值有限」，并支持明年 1 月对进口 BEV 加税。<strong>这是把「本地化」从企业战略问题变成国家产业政策问题的标志性表态——行业协会与龙头同时站队，我方的建厂时间表已无迴避空间。</strong></span><a class="src" href="https://www.autospinn.com/2026/12/toyota-toyota-concerned-over-flood-of-vehicle-imports-and-weak-pickup-demand-153877" target="_blank">Autospinn 12/4</a></li>
+          <li><span class="text"><strong>累计大盘（1–10 月）：</strong>合计 <strong>606,387 辆</strong>，其中 รย.1 乘用车 531,144 辆、รย.2 十座以上 10,793 辆、รย.3 皮卡/货车 64,450 辆；按燃料分：BEV <strong>183,817 辆</strong>（<strong>30.31%</strong>）已超柴油 172,821 辆（28.50%），纯电成为累计第一动力类型；混动 143,277 辆（23.63%）、汽油 87,626 辆（14.45%）、PHEV 18,682 辆（3.08%）。</span><a class="src" href="https://www.car250.com/10-2569-th-11.html" target="_blank">CAR250 11/14</a></li>
+          <li><span class="text"><strong>10 月单月：</strong><strong>53,750 辆</strong>，其中 BEV <strong>17,782 辆</strong>（<strong>33.08%</strong>）；9 月末累计 552,637 辆，10 月净增正好 53,750 辆。<strong>今日新增交叉口径：</strong>英文源报道 10 月销量<strong>同比 +9%</strong>，与我方累计口径方向一致（累计同比为正）。</span><a class="src" href="https://news.google.com/rss/search?q=Thai%20vehicle%20sales%20October%202026&hl=en&gl=US&ceid=US:en" target="_blank">Yahoo Finance 11/25（标题级）</a></li>
+          <li><span class="text"><strong>另一口径同日对照（ส.อ.ท. 批发量）：</strong>10 月 <strong>51,127 辆</strong>（+8.71%），其中 BEV <strong>16,488 辆</strong>（<strong>32.25%</strong>，+94.46%）、HEV 11,767 辆（23.02%，-4.44%）、ICE 5,962 辆（11.66%，<strong>-37.53%</strong>）、PHEV 2,312 辆（+193.77%）。累计 <strong>572,353 辆（+15.63%）</strong>、BEV <strong>178,726 辆（31.23%）</strong>。<strong>与注册口径的 53,750 / 606,387 差异属正常（批发 vs 上牌），引用时必须写明口径，不可混算。</strong></span><a class="src" href="https://autolifethailand.tv/sale-report-fti-nov-2026/" target="_blank">Autolife 11/25（ส.อ.ท.）</a></li>
+          <li><span class="text"><strong>产量端出现异常：10 月产量同比 -35%。</strong>Bangkok Post 11/24 归因于<strong>洪水</strong>（零部件供应与厂区停工双重冲击），并称这是年内最大单月跌幅。但 ส.อ.ท. 同日确认<strong>全年产量目标不变、所有工厂已复产</strong>——<strong>结论：这是供给侧的短期断点，不是需求转向。</strong>判断依据是销量端同期仍为正增长，说明库存车在填缺口。</span><a class="src" href="https://news.google.com/rss/search?q=Thai%20auto%20output%20falls%2035%25%20October%20flood&hl=en&gl=US&ceid=US:en" target="_blank">Bangkok Post 11/24（标题级）</a></li>
+          <li><span class="text"><strong>品牌格局（累计）：</strong>Toyota 208,209（34.3%）、Honda 64,016、Isuzu 54,912、BYD 37,721、OMODA &amp; JAECOO 29,894、MG 28,191、Mitsubishi 22,538、GWM 16,895、GAC AION 16,515、Geely 14,795；<strong>XPENG 5,443 位列第 21</strong>（全动力口径）。</span><a class="src" href="https://www.car250.com/10-2569-th-11.html" target="_blank">CAR250 11/14</a></li>
+          <li><span class="text"><strong>车型榜：</strong>Hilux 62,888、Yaris Ativ 59,586、D-Max 43,508、Yaris Cross 30,942、HR-V 20,693；<strong>BEV 车型第一为 JAECOO 5 EV 20,118 辆</strong>，其后 Geely EX2 11,923、BYD Atto 3 10,945、BYD Dolphin 10,377、MG S5 EV 10,068。<strong>XPENG G6 3,218 辆、X9 2,225 辆</strong>处于高价带区间。</span><a class="src" href="https://www.car250.com/10-2569-th-11.html" target="_blank">CAR250 11/14</a></li>
+          <li><span class="text"><strong>行业组织开始推「安全标准」立规：</strong>泰国 EV 协会提出 <strong>4 项安全标准</strong>，背景是 EV 注册量<strong>同比 +28%</strong>。这是继 MG 取得首个车用电池 มอก.（TISI）认证之后，监管侧第二次把「电池/整车安全」从企业自述转为行业标准——<strong>对未参与标准制定的品牌是隐性合规成本。</strong></span><a class="src" href="https://news.google.com/rss/search?q=%E0%B8%AA%E0%B8%A1%E0%B8%B2%E0%B8%84%E0%B8%A1%E0%B8%A3%E0%B8%96%20EV%20%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%A0%E0%B8%B1%E0%B8%A2&hl=th&gl=TH&ceid=TH:th" target="_blank">BiztalkNEWS 11/25（标题级）</a></li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3>政策动向</h3>
+        <ul>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>Isuzu 的三点政策诉求：① 把进口车税制重构从 BEV 扩至 HEV／ICE／商用车／皮卡；② 放宽皮卡分期贷款审批以救萎缩的皮卡市场；③ 继续推 B30 生物柴油（比 B7 便宜 6 铢以上）。</strong>这是一份「本地制造方联名状」的缩影——日系用税制公平性把中系进口车框进同一套规则。<strong>对我方：短期（12 月）无影响，中期（2027）意味着税档不会因车型类别而豁免，纯电 SUV 也在网内。</strong></span><a class="src" href="https://www.autospinn.com/2026/12/isuzu-pick-up-isuzu-153879" target="_blank">Autospinn 12/4（Isuzu）</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>消费税厅确认推进「BALANCE 2570（2027）」计划，全面重构汽车与燃料税制，并加强稽查。</strong>与「2027/1/1 进口 BEV 消费税 10%→35%」是同一条执行链上的上游动作：<strong>税制重写 = 税档、税基、优惠条件都可能重新定义</strong>，而不只是单一税率上调。对我方：<strong>「锁价到年底」的话术必须留出「税制细节未定」的缓冲，避免把不可控的政策变量承诺成公司义务。</strong></span><a class="src" href="https://news.google.com/rss/search?q=%E0%B8%AA%E0%B8%A3%E0%B8%A3%E0%B8%9E%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%B4%E0%B8%95%20BALANCE%202570%20%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B5%E0%B8%A3%E0%B8%96%E0%B8%A2%E0%B8%99%E0%B8%95%E0%B9%8C&hl=th&gl=TH&ceid=TH:th" target="_blank">Bangkokbiznews 12/4（标题级）</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>十四项电池规格强制披露（สคบ.）：</strong>容量、化学体系、衰减曲线、质保条件等逐项列明后方可销售。<strong>实质是把「电池焦虑」从销售话术转成合规文件</strong>——谁的性能曲线经得起书面披露，谁在车展的对比中就占优。我方 71.1 kWh（L05）与 110 kWh（G9L）均已公开，建议在展台直接把 14 项做成对照牌。</span><a class="src" href="https://news.google.com/rss/search?q=%E0%B8%AA%E0%B8%84%E0%B8%9A%20%E0%B8%89%E0%B8%A5%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%96%20EV%2014%20%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3&hl=th&gl=TH&ceid=TH:th" target="_blank">Thansettakij 12/3（标题级）</a></li>
+          <li><span class="text"><strong>35% 档的适用条件（现行口径）：</strong>2027/1/1 起，<strong>无泰国生产基地</strong>的 CBU 进口 BEV / REEV 适用 35% 消费税；<strong>有</strong>生产基地者适用较低档（按本地化程度分级）。财政部表述为「奖励长期投资、推动泰国成为绿色车生产与出口基地」。<strong>2026 年 12 月是现行税率的最后一个完整成交月</strong>，距离税档落地 <strong>36 天</strong>。</span><a class="src" href="https://www.autospinn.com/2026/11/boi-japanese-automakers-153489" target="_blank">Autospinn 11/21（BOI 通稿）</a></li>
+          <li><span class="text"><strong>本地化名单再添两家（今日）：</strong>LEPAS（奇瑞）启动 L6 在泰组装、Mercedes-Benz 确认全系 CKD 并把泰国作 BEV 生产基地。加上 CHANGAN（累计 100 亿铢、产能目标 20 万辆/年）、日系 6 家（5 年 1,340 亿铢）、GWM（首家完成 EV 3.5 本地化），<strong>「有本地基地」的队列已基本排满主流玩家</strong>。</span><a class="src" href="https://autolifethailand.tv/official-start-produced-lepas-l6-in-thailand/" target="_blank">Autolife 11/25</a></li>
+          <li><span class="text"><strong>税制换投资：日系 6 家承诺 5 年 1,340 亿铢。</strong>11/23 总理亲自主持会议，Toyota/Honda/Isuzu/Mitsubishi/Mazda/Nissan 确认新增投资并集体表态支持 E20/B20 生物燃料、要求政府加建充电站；财政部副部长同场说明新消费税结构。<strong>政策重心已从「惩罚进口 BEV」转为「用税档换资本 + 多能源并行」</strong>。</span><a class="src" href="https://marketeeronline.co/archives/501915" target="_blank">Marketeer 11/23</a></li>
+          <li><span class="text"><strong>供给端政策预期：</strong>ส.อ.ท. 明确洪水不改变 2026 全年产量目标，各厂已复产。<strong>这意味着 11–12 月的产量会以「补库存 + 追订单」的形式反弹</strong>，对年底抢交付是利好，但也意味着 12 月到港的车不止我方一家，清关与上牌环节会更拥堵。</span><a class="src" href="https://autolifethailand.tv/flood-in-thailand-not-effect-to-production-in-automotive-industry-2026/" target="_blank">Autolife（ส.อ.ท.）</a></li>
+          <li><span class="text"><strong>合规门槛显性化：</strong>MG 取得泰国首个车用电池 มอก.（TISI）认证后，EV 协会再推 4 项安全标准，监管正把「电池安全」从企业自述转为强制认证；未取证品牌在保险定价与车队采购（B2B）上可能形成隐性劣势。</span><a class="src" href="https://www.autospinn.com/2026/11/mg-mg-battery-153360" target="_blank">Autospinn 11/20</a></li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3>汇率监测</h3>
+        <ul>
+          <li><span class="text"><strong>USD/CNY 6.6806</strong> <span class="up">▲ +0.11%（较 12/4 的 6.6735）</span>：人民币在 6.68 附近持稳，日内波动不到 0.2%。对我方是中性——以美元计价的三电与芯片采购折算成本基本锁定，真正影响成本的是 2027 年 1 月的关税档位，而不是汇率。</span><a class="src" href="https://open.er-api.com/v6/latest/USD" target="_blank">er-api 12/5</a></li>
+          <li><span class="text"><strong>USD/THB 33.9890</strong> <span class="up">▲ +0.44%（较 12/4 的 33.8395）</span>：泰铢重新走弱、回到 33.99，是近一个月的偏弱端。<strong>「泰铢弱 + 35% 关税倒计时 + 8 万以旧换新补贴」三件事同向叠加，构成 12 月最强的「现在就买」理由</strong>——这套话术对手一定会用，我方不用就只是把客户让出去。</span><a class="src" href="https://open.er-api.com/v6/latest/USD" target="_blank">er-api 12/5</a></li>
+          <li><span class="text"><strong>THB/CNY 0.19655</strong> <span class="down">▼ -0.33%（较 12/4 的 0.19721）</span>：每 100 万泰铢折合约 <strong>19.66 万元</strong>人民币。按今日汇率：G9L 2,399,000 ≈ <strong>47.2 万元</strong>、L05 1,199,000 ≈ <strong>23.6 万元</strong>、G6 1,189,000 ≈ <strong>23.4 万元</strong>、L03 899,000 ≈ <strong>17.7 万元</strong>；对手侧 DEEPAL S07 ICONIC 1,259,000 ≈ <strong>24.7 万元</strong>、Honda Avancier 1,889,000 ≈ <strong>37.1 万元</strong>、Mercedes GLC 纯电 3,490,000 ≈ <strong>68.6 万元</strong>。</span><a class="src" href="https://open.er-api.com/v6/latest/USD" target="_blank">er-api 12/5</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header competitor">🎯 二、敌情监测</div>
+    <div class="section-body">
+
+      <div class="subsection">
+        <h3>主要竞品价格表</h3>
+        <div class="note">价格为已核验的官方指导价 / 当期促销价（泰铢）；<strong>「营销政策」列仅写本期能取证的促销内容</strong>，未重抓的品牌如实标注「本期未核验」，不以旧促销填充。</div>
+        <table>
+          <tr><th>品牌 / 车型</th><th>售价（THB）</th><th>动力</th><th>营销政策（12月）</th><th>来源</th></tr>
+          <tr><td>MG URBAN Standard</td><td>→ <strong>499,900</strong></td><td>BEV</td><td><span class="badge badge-down">促销价</span> 官网标注优惠 80,000；42.8 kWh / 435 km，泰国产</td><td><a href="https://www.car250.com/new-mg-urban-2026-26.html" target="_blank">CAR250</a></td></tr>
+          <tr><td>MG4 X Long Range</td><td>→ <strong>669,900</strong></td><td>BEV</td><td><span class="badge badge-down">促销价</span> 官网标注优惠 80,000；62.2 kWh / 540 km，泰国产</td><td><a href="https://www.car250.com/mg4-electric-minor-change-2026-10.html" target="_blank">CAR250</a></td></tr>
+          <tr><td>MG4 Electric MY2026</td><td><strong>599,900–669,900</strong></td><td>BEV</td><td><span class="badge badge-new">改款开卖</span> 小改款在泰开售</td><td><a href="https://www.car250.com/mg4-electric-minor-change-2026-10.html" target="_blank">CAR250</a></td></tr>
+          <tr><td>MG S5 EV PLUS</td><td><strong>619,900–799,900</strong></td><td>BEV</td><td><span class="badge badge-down">特价</span> 416–550 km；电池终身不限里程质保</td><td><a href="https://www.car250.com/mg-s5-ev-plus-th-2026-24.html" target="_blank">CAR250</a></td></tr>
+          <tr><td>MG IM5</td><td><strong>1,449,000</strong></td><td>BEV</td><td><span class="badge badge-down">降价</span> 100 kWh / 860 km NEDC / DC 396 kW</td><td><a href="https://www.car250.com/new-mg-im5-th-2026-12.html" target="_blank">CAR250</a></td></tr>
+          <tr><td>CHERY Q QLICK</td><td>469,900 → <strong>429,900</strong></td><td>BEV</td><td><span class="badge badge-down">直降 40,000</span> 11/16–12/31（官方标注与 Motor Expo 同款），含终身质保 + 5 年救援 + 1 年一类险</td><td><a href="https://www.car250.com/chery-q-ev-2026-11.html" target="_blank">CAR250 11/16</a></td></tr>
+          <tr><td>LEPAS L6</td><td><strong>769,900–799,900</strong></td><td>BEV</td><td><span class="badge badge-up">本地组装启动</span> 11/25 起在泰 CKD 组装，直接对标 2027 新税档；首批 1,000 辆 CBU 已交付</td><td><a href="https://autolifethailand.tv/official-start-produced-lepas-l6-in-thailand/" target="_blank">Autolife 11/25</a></td></tr>
+          <tr><td>Geely EX2</td><td>429,990–489,990</td><td>BEV</td><td>8 月起无公开促销（累计 11,923 辆）</td><td><a href="https://www.car250.com/new-geely-ex2-th-2026-06.html" target="_blank">CAR250</a></td></tr>
+          <tr><td>WULING Mini EV</td><td><strong>299,900</strong></td><td>BEV</td><td><span class="badge badge-new">车展定价</span> 12/1 公布：LITE/PRO 两档同价 299,900，后驱 4 座、301 km CLTC；同期筹备本地新厂</td><td><a href="https://www.car250.com/wuling-mini-ev-2026-th-10.html" target="_blank">CAR250 12/1</a></td></tr>
+          <tr><td>NEVO Q05</td><td><strong>589,900–649,900</strong>（降 60,000 后）</td><td>BEV</td><td><span class="badge badge-down">直降 60,000</span> Motor Expo 专属；462 km NEDC</td><td><a href="https://www.car250.com/nevo-q05-new-2026-expo.html" target="_blank">CAR250 12/1</a></td></tr>
+          <tr><td>Honda e:N2</td><td>1,429,000 → <strong>1,099,000</strong></td><td>BEV</td><td><span class="badge badge-down">直降 330,000</span> 约 23% 清库存；530 km NEDC；泰国产</td><td><a href="https://www.car250.com/new-honda-th-en2-2026-11.html" target="_blank">CAR250 12/1</a></td></tr>
+          <tr><td>Deepal S05</td><td>799,000–969,000</td><td>BEV / REEV</td><td>本期未核验</td><td><a href="https://www.car250.com/deepal-s05-bev-reev-2026-1.html" target="_blank">CAR250</a></td></tr>
+          <tr><td>DEEPAL S07 ICONIC Edition</td><td><strong>1,259,000</strong></td><td>BEV</td><td><span class="badge badge-new">东盟首发</span> 12/3 Motor Expo 首秀，双色车身；585 km / 15 分钟快充；比 L05（1,199,000）高 6 万、比 G6（1,189,000）高 7 万</td><td><a href="https://www.autospinn.com/2026/12/deepal-s07-iconic-edition-153868" target="_blank">Autospinn 12/3</a></td></tr>
+          <tr><td>GAC AION V 602 Luxury</td><td>899,900 → <strong>799,900</strong></td><td>BEV</td><td><span class="badge badge-down">直降 100,000</span> 80 万级纯电 SUV，与 Deepal S05 同带</td><td><a href="https://www.car250.com/gac-aion-v-602-11.html" target="_blank">CAR250 10/26</a></td></tr>
+          <tr><td>GAC AION i60 BEV</td><td>待公布（Motor Expo 定价）</td><td>BEV</td><td><span class="badge badge-new">新车</span> 77.6 kWh / 602 km NEDC / DC 160 kW</td><td><a href="https://www.car250.com/new-gac-aion-i60-bev-reev-2026-25.html" target="_blank">CAR250 11/16</a></td></tr>
+          <tr><td>BYD Sealion 7 Premium</td><td>1,199,900 → <strong>1,099,900</strong></td><td>BEV</td><td><span class="badge badge-down">直降 100,000</span> 叠加 lifetime warranty（10/17 起，未见回调）</td><td><a href="https://www.car250.com/byd-sealion-7-th-2026-11.html" target="_blank">CAR250 10/17</a></td></tr>
+          <tr><td>CHANGAN（工厂投资）</td><td>—（整车价本期未取）</td><td>BEV / REEV</td><td><span class="badge badge-up">产能扩张</span> 累计投 100 亿铢，二期 60 亿铢、新增 4–6 款，目标 20 万辆/年</td><td><a href="https://news.google.com/rss/search?q=CHANGAN%20%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%9C%E0%B8%A5%E0%B8%B4%E0%B8%95%20EV%20when:7d&hl=th&gl=TH&ceid=TH:th" target="_blank">Brand Buffet 11/21（标题级）</a></td></tr>
+          <tr><td>ZEEKR X（MY2026）</td><td>899,000–1,069,000</td><td>BEV</td><td>官方降价 300,000 后价格锚；车展 campaign「10,000 Togetherness」</td><td><a href="https://www.car250.com/zeekr-x-2026-th-450.html" target="_blank">CAR250</a></td></tr>
+          <tr><td>Li Auto MEGA HOME（右舵）</td><td>约 <strong>3,299,000</strong> 起（预期）</td><td>BEV（大型 MPV）</td><td><span class="badge badge-new">新品牌入泰</span> 12/3 泰媒披露预期起售价 3,299,XXX、580 km WLTP、7 座；EVANTE 为 Mega Dealer，12 月起 3 店 → 2027 年 6 店</td><td><a href="https://www.headlightmag.com/official-price-li-mega-home/" target="_blank">Headlight 12/3</a></td></tr>
+          <tr><td>DENZA D9 2026</td><td>—（分期方案已发布，车身价本期未取）</td><td>BEV / DM-i（豪华 MPV）</td><td><span class="badge badge-new">金融战</span> 11/22 上线逐档月供表，以月供而非降价守 200 万级 MPV</td><td><a href="https://www.autospinn.com/2026/11/installment-schedule-denza-d9-2026-153468" target="_blank">Autospinn 11/22</a></td></tr>
+          <tr><td>VOYAH DREAM BEV</td><td>约 <strong>2,590,000</strong>（预期价）</td><td>BEV（MPV）</td><td><span class="badge badge-new">区域基地</span> 首批 1,000 辆发运；泰国定为东盟基地；119.6 kWh / 650 km NEDC / AWD</td><td><a href="https://news.google.com/rss/search?q=Voyah%20Dream%20Thailand%20baht&hl=en&gl=US&ceid=US:en" target="_blank">GlobalChinaEV 11/21（标题级）</a></td></tr>
+          <tr><td>Mitsubishi Pajero Sport Prime</td><td><strong>1,199,000</strong></td><td>PPV（动力形式未核验）</td><td><span class="badge badge-new">车展首发</span> 第 43 届 Motor Expo 投放，泰国产；与我方 G6 Standard 1,189,000 仅差 1 万铢</td><td><a href="https://www.autospinn.com/2026/11/new-mitsubishi-pajero-sport-prime-2026-2027-153706" target="_blank">Autospinn 11/29</a></td></tr>
+          <tr><td>Mitsubishi XFORCE HEV MAX</td><td>999,000 起</td><td>HEV</td><td><span class="badge badge-new">车展首发</span> 泰国产混动 SUV，卡在 L03（899,000）与 G6（1,189,000）之间</td><td><a href="https://www.autospinn.com/2026/11/new-mitsubishi-xforce-hev-max-2026-2027-153705" target="_blank">Autospinn 11/29</a></td></tr>
+          <tr><td>LUXEED LLounge / Stormax</td><td>未公布（2027 年初入泰）</td><td>BEV（豪华旗舰）</td><td><span class="badge badge-new">新品牌入泰</span> 华为鸿蒙智行系，两款旗舰打豪华带；无本地生产计划</td><td><a href="https://www.autospinn.com/2026/11/luxeed-llounge-and-stormax-153666" target="_blank">Autospinn 11/28</a></td></tr>
+          <tr><td>XPENG L05</td><td><strong>1,199,000</strong></td><td>BEV</td><td><span class="badge badge-new">东盟首发</span> 12/2 Motor Expo 首发；249 马力 / 71.1 kWh / 550 km NEDC；与 G6 Standard（1,189,000）同价带，需分线</td><td><a href="https://www.headlightmag.com/official-price-xpeng-l05/" target="_blank">Headlight 官方价</a></td></tr>
+          <tr><td>Honda CR-V HRC TrailSport</td><td><strong>1,799,000</strong></td><td>HEV（未逐项核验）</td><td><span class="badge badge-new">车展首发</span> 12/1 Motor Expo 投放，运动化外观套件；卡在 X9 与 G9L 之间</td><td><a href="https://www.car250.com/new-honda-cr-v-hrc-trailsport.html" target="_blank">CAR250 12/1</a></td></tr>
+          <tr><td>Honda HR-V MY2026</td><td><strong>929,000–1,207,000</strong></td><td>HEV / 汽油</td><td><span class="badge badge-new">官方价</span> 12/2 公布，新增 HRC TrailSport 版本，装备升级</td><td><a href="https://www.headlightmag.com/official-price-honda-hr-v-my2026/" target="_blank">Headlight 12/2</a></td></tr>
+          <tr><td>Mercedes-Benz GLC 纯电</td><td><strong>3,490,000</strong></td><td>BEV</td><td><span class="badge badge-new">车展定价</span> 12/2 公布，同台展 G 450 d Vintage Look（泰国首秀）</td><td><a href="https://news.google.com/rss/search?q=GLC%20%E0%B9%84%E0%B8%9F%E0%B8%9F%E0%B9%89%E0%B8%B2%203.49%20%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%99&hl=th&gl=TH&ceid=TH:th" target="_blank">Workpoint 12/2（标题级）</a></td></tr>
+          <tr><td>Mazda 纯电 SUV（全系）</td><td>—（锁价，未调价）</td><td>BEV</td><td><span class="badge badge-up">价格承诺</span> 官方宣布「年底前不涨价」，以锁价替代折扣</td><td><a href="https://news.google.com/rss/search?q=Mazda%20%E0%B8%A2%E0%B8%B7%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2%20%E0%B9%84%E0%B8%9F%E0%B8%9F%E0%B9%89%E0%B8%B2&hl=th&gl=TH&ceid=TH:th" target="_blank">Dailynews 12/2（标题级）</a></td></tr>
+          <tr><td>XPENG G6 Standard Range</td><td>1,189,000</td><td>BEV</td><td>本期未核验（沿用本季已核验价）</td><td><a href="https://checkraka.com/car/xpeng" target="_blank">checkraka</a></td></tr>
+          <tr><td>XPENG G9L Ultra（官方价修正）</td><td><strong>2,399,000</strong></td><td>BEV</td><td><span class="badge badge-new">加订抢交付</span> 585 PS / 110 kWh / DC 540 kW / Turin 芯片；11/24 宣布追加进口；泰国+印尼同步上市</td><td><a href="https://autolifethailand.tv/official-price-xpeng-g9l-ev-bev-d-suv-thailand/" target="_blank">Autolife 官方价</a></td></tr>
+        </table>
+      </div>
+
+      <div class="subsection">
+        <h3>竞争动态</h3>
+        <ul>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>BYD 用「展台规模」打声量：39 台 EV/PHEV、2,279 平方米、9 款试驾车，Sealion 8 / Ti7 / New DENZA D9 Premier 三款首秀，并公布 1000V 架构、第二代刀片电池、Flash 闪充。</strong>再加 Netflix 联名与「หลิงหลิง คอง」12/6 见面会——<strong>这是把车展当消费展在运营：技术叙事（1000V／闪充）+ 娱乐流量（Netflix／明星）+ 试驾转化（9 款）三条腿同时走。</strong>对照我方：L05 首发已完成，展台没有第二个流量点时，<strong>唯一可补的是「试驾密度 + 交付承诺」，用体验和确定性换取停留时间。</strong></span><a class="src" href="https://www.autospinn.com/2026/12/bydv-153878" target="_blank">Autospinn 12/4（BYD）</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>韩系用最大折扣抢车展：Hyundai 全系（柴油／混动／EV）在 A20 展台最高直降 500,000，并赠 Sulwhasoo 护肤礼盒。</strong>50 万铢的降幅已经超过多数中系品牌的车展折扣（NEVO 6 万、CHERY 4 万），<strong>说明韩系在泰已放弃价格守位、转向清库存</strong>；赠品策略则瞄准女性与家庭决策者。<strong>对我方：Hyundai 的降价不会直接抢 L05 的客（价位与品牌调性不同），但会把「车展就该有折扣」的预期抬高——我方越坚持不降价，越需要把「不降价＝保值」讲成主动选择。</strong></span><a class="src" href="https://www.autospinn.com/2026/12/hyundai-motor-expo-2026-153865" target="_blank">Autospinn 12/3（Hyundai）</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>DEEPAL S07 ICONIC Edition 以 1,259,000 完成东盟首发，正落在我方 L05（1,199,000）与 G6（1,189,000）的上方 6–7 万。</strong>585 km 续航、15 分钟快充、双色车身，主打「听取 3 年用户声音」的改款叙事。<strong>它的定价策略很清楚：不去 119 万硬碰，而是用「高配版」多要 6 万——这恰好证明 120 万带已经拥挤到必须靠配置分层，而我方在同一个价位放了两款车（L05 / G6），等于自己和自己分层。</strong></span><a class="src" href="https://www.autospinn.com/2026/12/deepal-s07-iconic-edition-153868" target="_blank">Autospinn 12/3（DEEPAL）</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>ZEEKR 把 7GT 的右舵首秀放在泰国车展，同台还有 AION i60（77.6 kWh / 602 km NEDC）与 CHANGAN NEVO Q06（预期低于百万）。</strong>三家都在补「100 万上下的纯电轿车／SUV」这一格，而这正是 L03（899,000）与 L05（1,199,000）之间的缝隙。<strong>我方产品线在这一带是「有车但不成线」，对手是「一次上三款」。</strong></span><a class="src" href="https://www.car250.com/zeekr-news-09.html" target="_blank">CAR250（ZEEKR 7GT）</a> <a class="src" href="https://www.car250.com/new-gac-aion-i60-bev-reev-2026-25.html" target="_blank">CAR250（AION i60）</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>车展开幕日的折扣横向对比：折扣率与价位带呈反比。</strong>按官方标价与降幅测算：NEVO Q05 降 60,000（约 9.2%）、CHERY Q 降 40,000（约 8.5%）、CHERY V23 降 60,000、Honda e:N2 降 330,000（<strong>约 23%</strong>，清库存性质）、WULING Mini EV 直接以 299,900 定价入市。<strong>两组不同打法：30–65 万带用「百分比折扣」抢首次购车客；100 万以上用「大额清库」保现金流。</strong>我方 G9L 2,399,000 与 G6 1,189,000 都不在这两条折扣逻辑里——<strong>我方的车展牌只能是「锁价 + 交付承诺 + 权益包」，价格本身没有空间，硬跟会伤残值。</strong></span><a class="src" href="https://www.car250.com/nevo-q05-new-2026-expo.html" target="_blank">CAR250（NEVO）</a> <a class="src" href="https://autolifethailand.tv/official-discount-price-chery-v23-motor-expo-2026/" target="_blank">Autolife（CHERY V23）</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>Geely 在泰累计销量突破 20,000 辆，并宣布借 Banthuri 集团旗下工厂作为本地产组装基地，同步推 EX2 新配色。</strong>这是「销量已成立 + 本土产能落地」的组合拳：EX2 累计注册 11,923 辆（1–10 月，BEV 车型第 2），<strong>说明 43–49 万带的中国纯电已经形成规模效应，且正在把成本结构迁到泰国境内</strong>。本地化名单再 +1，我方的相对位置继续后移。</span><a class="src" href="https://news.google.com/rss/search?q=GEELY%20%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%82%E0%B8%B2%E0%B8%A2%20%E0%B9%84%E0%B8%97%E0%B8%A2%2020%2C000&hl=th&gl=TH&ceid=TH:th" target="_blank">Forbes Thailand 12/1（标题级）</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>Honda 把全球首发放在泰国：Avancier 1,889,000，3 排混动 D-SUV。</strong>对位逻辑很清楚——用「泰国产 + 7 座 + 不用充电 + 190 万」截走 X9（MPV，200 万以上）与 G9L（239.9 万）之间的家庭客。<strong>这已经是本月第三次日系用「同价位换动力」而非降价应战（前两次是三菱 Pajero Sport Prime 1,199,000、XFORCE HEV MAX 999,000）。</strong>我方的回应不能停留在参数，必须回答「没有家充条件的人为什么还该买纯电」。</span><a class="src" href="https://www.car250.com/all-new-honda-avancier-2026-12.html" target="_blank">CAR250 12/1</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>三菱的双车战术是对纯电最精准的一次「同价位换动力」：1,199,000 的 Pajero Sport Prime 对上 1,189,000 的 G6，999,000 的 XFORCE HEV MAX 卡在 L03 与 G6 之间。</strong>它不需要打赢价格战，只要让家庭用户在「1.2 百万预算」时多一个「不用充电、7 座/大空间、泰国产、保值率」的选项。<strong>我方在 100–120 万带的应对不能只讲 800V 与智驾，必须正面回答「为什么不用桩也能过得好」——即家用充电条件不足的用户，我方给出什么替代方案（免费家充安装 / 合作快充包 / 代客充电）。这是本周最值得补的一张牌。</strong></span><a class="src" href="https://www.autospinn.com/2026/11/new-mitsubishi-pajero-sport-prime-2026-2027-153706" target="_blank">Autospinn 11/29</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>豪华带的 2027 排队继续加长：LUXEED 宣布 2027 年初带 LLounge / Stormax 入泰。</strong>加上 Li MEGA（12 月首发、EVANTE 3 店起步）、VOYAH DREAM（东盟基地、约 259 万）、DENZA D9（月供表），<strong>2027 年泰国豪华带会同时出现 4–5 个中系高端品牌，且多数没有本地工厂</strong>——<strong>说明「无本地生产」在中系高端阵营是普遍状态，我方的劣势是相对的、不是独有的</strong>；真正被拉开差距的是渠道密度与交付服务，而不是税档本身。</span><a class="src" href="https://www.autospinn.com/2026/11/luxeed-llounge-and-stormax-153666" target="_blank">Autospinn 11/28</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>Leapmotor 宣布在泰设组装厂、2027 年投产、本地零部件比例目标 70–80%。</strong>其泰国累计注册仅 <strong>370 辆</strong>（1–10 月），销量远小于我方 5,443 辆，<strong>却已把「本地组装换税档」的路径排上日程</strong>——再次验证当前竞争的分水岭不是当期销量，而是<strong>是否在 2027 年前落地本地产能</strong>。对照名单：LEPAS（已 CKD 组装）、Benz（全系 CKD）、CHANGAN（二期 60 亿铢）、GWM（首家完成 EV 3.5 本地化）、日系 6 家（5 年 1,340 亿铢）。<strong>我方目前只有「法人注册 + 合资建厂计划」，仍是名单里唯一没有开工时间表的规模化玩家。</strong></span><a class="src" href="https://autolifethailand.tv/exclusive-interview-leapmotor-thailand/" target="_blank">Autolife（Leapmotor 专访）</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>车展（12/2–13）展台清单再添三家，且都在抢「调价前」窗口：</strong>iCAUR 展 V27 + ROBOX 概念车并给「特别优惠」；Wuling Mini EV 车展公布价格；Nissan e-POWER 全系年终方案；Honda Avancier 12/1 定价、HR-V e:HEV TRAILSPORT 同台。<strong>对我方的直接压力是「声量密度」：12/2–13 期间每天有 3–5 场发布会，G9L 已定价、无新车可发，唯一可打的牌是交付节奏与权益加码——建议把「锁价 + 交付时间承诺」做成车展期专属政策，否则 12 月只剩被动接单。</strong></span><a class="src" href="https://www.autospinn.com/2026/11/icaur-v27-robox-concept-car-งาน-motor-expo-2026-153701" target="_blank">Autospinn 11/27</a></li>
+
+          <li><span class="text"><strong>LEPAS 走通「CBU 抢窗口 + CKD 锁税档」两步走（今日新增）。</strong>L6 官方价 769,900–799,900，首批 1,000 辆 CBU 已发运交付，同时本地组装线启动、标题直言「迎接新税制」。<strong>它的路径值得抄：先用进口车把 76–80 万带的价格认知做出来，再用本地组装把 2027 后的成本锁死。我方目前只有第一步。</strong></span><a class="src" href="https://autolifethailand.tv/official-start-produced-lepas-l6-in-thailand/" target="_blank">Autolife 11/25</a></li>
+          <li><span class="text"><strong>豪华品牌也站队本地生产：Benz 全系 CKD + 泰国作 BEV 基地。</strong>这打破了「豪华车可以靠进口豁免」的想象——<strong>连 Benz 都选择用本地组装换税档，说明「纯进口」在 2027 之后是明确的高税档位置</strong>，而非可谈判的灰色地带。</span><a class="src" href="https://autolifethailand.tv/benz-ckd-s-class/" target="_blank">Autolife</a></li>
+          <li><span class="text"><strong>VOYAH DREAM 预期价 259 万，正面对上 G9L 的 239.9 万。</strong>首批 1,000 辆已发运，泰国被定为东盟基地。GlobalChinaEV 给出的预期价 2,590,000 比 G9L Ultra 高约 19 万泰铢，<strong>但 VOYAH 是 MPV、X9 才是同形体对手</strong>——12 月车展 MPV 带（Li MEGA / DENZA D9 / VOYAH DREAM / X9）四方混战已成定局。</span><a class="src" href="https://news.google.com/rss/search?q=Voyah%20Dream%20Thailand%20baht&hl=en&gl=US&ceid=US:en" target="_blank">GlobalChinaEV 11/21（标题级）</a></li>
+          <li><span class="text"><strong>MG 双车促销，泰国产身份是它的护城河：</strong>URBAN Standard 促销价 499,900（42.8 kWh / 435 km）、MG4 X Long Range 促销价 669,900（62.2 kWh / 540 km），官网标注优惠各 80,000，两款均标注「泰国产」。<strong>税改后「泰国产」本身就是卖点</strong>，MG 可以把促销与「不受 35% 影响」绑成一个完整说服链。</span><a class="src" href="https://www.car250.com/new-mg-urban-2026-26.html" target="_blank">CAR250</a></li>
+          <li><span class="text"><strong>DENZA 换战场：不谈降价，谈月供。</strong>D9 2026 分期方案专页 11/22 上线（逐档列出月供）。在 MG／AION／BYD 用现金直降打 50–110 万带的同时，DENZA 对 200 万级豪华 MPV 采取「月供可负担性」话术——<strong>G9L 的 239.9 万直接需要接这一招</strong>：若只讲 540 kW 不讲月供测算，在高价带会被替代表述。</span><a class="src" href="https://www.autospinn.com/2026/11/installment-schedule-denza-d9-2026-153468" target="_blank">Autospinn 11/22</a></li>
+          <li><span class="text"><strong>车展（12/2–13）占位清单：</strong>Li MEGA、Honda Avancier（3 排 D-SUV 混动，<strong>12/1 泰国全球首发投产</strong>）、HR-V e:HEV TRAILSPORT、AION i60、WULING Mini EV、VOYAH DREAM、DENZA D9、GWM ORA 7 Touring（691,000）均把价格或首发放在该窗口。XPENG 侧 G9L 已定价 2,399,000，车展看点转为「交付节奏 + 是否补权益」。</span><a class="src" href="https://www.autospinn.com/2026/11/honda-hr-v-e-hev-2026-153335" target="_blank">Autospinn 11/21</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header brand">🔍 三、我情监测（小鹏汽车 · 社媒口碑）</div>
+    <div class="section-body">
+
+      <div class="subsection">
+        <h3>今日我情主线</h3>
+        <div class="highlight"><strong>12/4 我方出现了三条「可对外讲、且都可核验」的新资产：车展订单目标 3,000 辆（去年 3 倍）、清迈累计交付破 500 辆、自研芯片进入量产叙事。</strong>三条合起来回答的是同一个问题——<strong>「买小鹏之后谁管我」</strong>：订单目标证明需求在，清迈 500 辆证明曼谷之外能交能修，自研芯片证明后续 OTA 与备件成本可控。这比再讲一次 540 kW 更贴近车展现场家庭客的真实顾虑。<br><br>
+      但同一时间，行业的对照组也在变硬：<strong>Toyota 12/4 官方简报把「近一半 BEV 是 CBU 进口、80 多款车单车月均仅 200 辆」摆到台面上，并公开支持明年 1 月加税</strong>——<strong>这句话的杀伤力在于它给「不本地化」定了性：不是价格问题，是产业价值问题。</strong>我方五款车分摊一个渠道，单车月均正落在这一区间，<strong>「本地组装」从成本问题升级为叙事合法性问题。</strong><br><br>
+      车展侧的压力同样具体：<strong>BYD 39 台车、2,279 平方米、1000V + 第二代刀片 + 闪充；Hyundai 最高直降 500,000；DEEPAL S07 ICONIC 以 1,259,000 东盟首发，正好落在我方 L05（1,199,000）与 G6（1,189,000）上方 6–7 万。</strong>对手在「展台规模」「折扣幅度」「配置分层」三个维度同时加压，<strong>而我方 L05 与 G6 的 1 万价差，在对手用 6 万价差做分层的对照下，显得像是没有分层。</strong><br><br>
+      <strong>结论：我方的 12 月是「承诺兑现 + 内部分线」双线任务。</strong>3,000 张车展订单要落在 13 天内完成（日均 230 张），同时展厅必须回答「L05 与 G6 差 1 万到底怎么选」。<strong>这两件事都不靠产品参数解决，靠的是书面化的交付窗口与清晰的产品话术——今天就能做，且不需要等总部。</strong></div>
+      </div>
+
+      <div class="subsection">
+        <h3>销量与渠道</h3>
+        <ul>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>L05 泰国官方价 1,199,000（249 马力 / 71.1 kWh / 550 km NEDC），12/2 在 Motor Expo 完成东盟首发。</strong>定位为家庭向纯电 SUV，补齐 L03（899,000）与 G6（1,189,000）之间的价格与尺寸空档。<strong>三点观察：① 「东盟首发在泰国」是可用的信任状，此前只有 G9L 的「泰印同步」；② 与 G6 价差仅 10,000，必须在话术上做出「5 座智驾 vs 家庭空间」的硬分界；③ 首发即车展，意味着 12 月订单会与 G9L／G6 共用同一批客流，考核口径应按车型拆开看，避免用总量掩盖结构。</strong></span><a class="src" href="https://www.headlightmag.com/official-price-xpeng-l05/" target="_blank">Headlight 官方价（L05）</a> <a class="src" href="https://news.google.com/rss/search?q=XPENG%20L05%20%E0%B8%AD%E0%B8%B2%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99&hl=th&gl=TH&ceid=TH:th" target="_blank">RYT9 12/2（标题级）</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>官方首次量化全年目标：2026 年 = 2025 年的 3 倍（3,700 → 约 11,100 辆）；Q4 追加进口量「约等于全年交付量」；L03 自 10 月初上市后订单反馈良好；公司判断 2026 全年大盘破 750,000 辆、BEV 占 35%，2027 年破 40%。</strong>压力测试：1–10 月已注册 <strong>5,443 辆</strong>，若目标 11,100 辆，则 11–12 月需交付约 <strong>5,600 辆</strong>（占全年目标一半）——<strong>这是把「加订」变成「必须清关」的硬约束，任何一批到港延误都会直接打在目标上。</strong></span><a class="src" href="https://autolifethailand.tv/interview-ceo-xpeng-thailand-new-tax-structure/" target="_blank">Autolife（CEO 专访）</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>分销方 MGC 定调年底冲量：Q4 利润判断破 4 亿铢、创历史纪录（标题级）。</strong>对我是双向信息——<strong>正向：渠道有明确的销量激励与资金能力，配合官方「追加进口、增量≈全年交付量」的表态，订单端不缺推力；风险：利润创新高的前提是交付兑现，若 12 月清关/PDI/上牌吞吐跟不上，Q4 的「创纪录」会变成「欠车」。建议本周内对外给出可核验的交付节奏（按批次/按门店的预计交付周），把承诺从口头变成时间表。</strong></span><a class="src" href="https://news.google.com/rss/search?q=MGC%20%E0%B8%A3%E0%B8%96%E0%B9%84%E0%B8%9F%E0%B8%9F%E0%B9%89%E0%B8%B2%20%E0%B8%81%E0%B8%B3%E0%B9%84%E0%B8%A3%20when:5d&hl=th&gl=TH&ceid=TH:th" target="_blank">มิติหุ้น（标题级）</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>「XPENG Motor（Thailand）」法人实体 11/16 完成注册，注册资本 300 万铢，董事为总部自动驾驶技术资深工程师 Li Qin。</strong>登记经营范围覆盖<strong>充电站投资/建设/运营、EPC 总包、质保与售后、售电、保险、运输物流</strong>——落在「充电基础设施 + 售后」而非整车销售（现有进口分销仍由 MGC-ASIA 旗下 X Mobility 承担）。<strong>解读：这是把「800V 快充网络」从经销商业务升级为厂家直营主体的动作</strong>，也是此前「XPENG Motors 与 MGC-ASIA 合资建组装厂」计划的法人前置步骤；<strong>但产能、选址、投产时间均未公布，社媒端目前几乎无讨论</strong>，属于「做了但没说」的沉默动作——在「明年必涨」话术满天飞的车展窗口，这本是可以主动讲的信任状。</span><a class="src" href="https://autolifethailand.tv/xpeng-register-new-company-in-thailand/" target="_blank">Autolife 11/28</a></li>
+          <li><span class="text"><strong>累计注册（1–10 月）：</strong>小鹏 <strong>5,443 辆</strong> = <strong>G6 3,218 辆</strong> + <strong>X9 2,225 辆</strong>，全动力品牌榜第 <strong>21</strong> 位；若只看 BEV 品牌则位列<strong>第 12</strong>（前 11：BYD 29,649 / OMODA &amp; JAECOO 27,382 / MG 25,481 / AION 16,238 / Geely 14,795 / Deepal 10,774 / Tesla 9,732 / Chery 8,377 / GWM 6,989 / ZEEKR 5,951 / Changan 5,672）。L03 尚未进入陆运厅可辨识车型榜。</span><a class="src" href="https://www.car250.com/10-2569-th-11.html" target="_blank">CAR250 11/14</a></li>
+          <li><span class="text"><span class="badge badge-new">今日新增</span> <strong>11 月单月：636 辆（L03 291 + G6 196 + X9 149），品牌榜第 16 位，三车型结构成立。</strong>L03 上市第四个月即成为品牌第一车型，说明 89.9 万的价格带确实是我方在泰国最有效的入口；但 G6 从 10 月 252 辆回落到 196 辆、X9 从 208 辆回落到 149 辆——<strong>L03 的增量没有完全来自新增需求，部分是把 G6/X9 的犹豫客户吸走了。展厅必须回答「L03 与 G6 差 29 万，差的到底是什么」。</strong></span><a class="src" href="https://www.car250.com/new-11-2026-2.html" target="_blank">CAR250 12/3</a></li>
+          <li><span class="text"><strong>10 月单月：</strong><strong>460 辆</strong>（G6 <strong>252 辆</strong> + X9 <strong>208 辆</strong>），两款车合计即品牌全部注册量，无第三款车型进入榜单——<strong>L03 的销量尚未在陆运厅口径显形</strong>，这是我方产品结构上的单点风险。</span><a class="src" href="https://www.car250.com/10-2569-th-11.html" target="_blank">CAR250 11/14</a></li>
+          <li><span class="text"><strong>进口节奏（延续 11/24 表态）：</strong>官方确认追加自中国进口整车，「增量约等于今年全年交付量」，目的是<b>在税改前完成交付</b>；客户因担心涨价而「希望年内尽快提车」，需求端已出现前置。<strong>叠加今日「10 月产量 -35%」的行业背景，12 月的关键指标不是订单而是交付能力</strong>（清关、PDI、上牌、展厅吞吐）。</span><a class="src" href="https://autolifethailand.tv/interview-ceo-xpeng-thailand-new-tax-structure/" target="_blank">Autolife 11/24</a></li>
+          <li><span class="text"><strong>全球化的加分项（今日新增）：</strong>G9L 在<strong>泰国与印尼同步上市</strong>，是 XPENG 旗舰 SUV 全球 rollout 的第一站组合。<strong>对泰国消费者是「不是试验市场」的心理信号</strong>——右舵双市场同步意味着备件与软件本地化会有规模摊薄，这是可以主动讲的故事，但目前社媒上几乎没人讲。</span><a class="src" href="https://news.google.com/rss/search?q=Xpeng%20G9L%20Thailand%20Indonesia&hl=en&gl=US&ceid=US:en" target="_blank">CnEVPost 11/23（标题级）</a></li>
+          <li><span class="text"><strong>渠道：</strong>拉玛 2 展厅 + 全功能服务中心（11/17 开业）覆盖曼谷东南部与暖武里通勤带。<strong>对照：理想借 EVANTE/ASAP 12 月即开 3 店、2027 年 6 店；VOYAH 把泰国升为东盟基地；LEPAS/Benz 已启动本地组装</strong>——网点密度与本地投资这两个比较项上，我方仍不占优。</span><a class="src" href="https://news.google.com/rss/search?q=XPENG%20%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%A1%202%20when:7d&hl=th&gl=TH&ceid=TH:th" target="_blank">Tech-hangout 11/17（标题级）</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>车展订单目标 3,000 辆（去年 3 倍），携 5 款智能 EV 参展。</strong>按 13 天展期折算日均约 230 张，是 10 月单月注册量（460 辆）的一半——<strong>这个目标的性质不是「卖多少」，而是「展厅与金融审批能不能在 13 天内处理 3,000 份申请」。</strong>若达成，1–10 月 5,443 辆的基数将在 12 月被单月订单显著抬升；若未达成，「3 倍年目标」的叙事会在年底被同一批媒体反问。</span><a class="src" href="https://news.google.com/rss/search?q=XPENG%20Motor%20Expo%202026%203%2C000&hl=th&gl=TH&ceid=TH:th" target="_blank">มิติหุ้น 12/2（标题级）</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>区域市场出现第一个可量化的「存量证据」：XPENG Chiangmai 宣布泰国北部累计交付突破 500 辆，并在当地发布 L05 Long Range Plus。</strong>这是曼谷之外第一个公开交付数字的区域市场，<strong>说明渠道已具备「省会城市交付 + 售后」的能力</strong>——恰好回应了 Pantip 上「外府保养要跑曼谷」的长期质疑。<strong>建议把这类区域数据做成系列（清迈 500 → 普吉／孔敬／合艾），它比任何参数都更能回答「买了以后谁来管我」。</strong></span><a class="src" href="https://news.google.com/rss/search?q=XPENG%20%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%20500%20%E0%B8%84%E0%B8%B1%E0%B8%99&hl=th&gl=TH&ceid=TH:th" target="_blank"> mgronline 12/3（标题级）</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>技术叙事上移：XPENG 自研芯片进入量产叙事，官方口径是「算力更高、成本更低」，并借此切入机器人业务。</strong>对泰国市场的直接价值不是算力数字，而是<strong>「智驾硬件自主 = 后续 OTA 与备件成本可控」</strong>——这正好能对冲「进口车配件贵、等得久」这条最常见的负面评价。<strong>但社媒端目前几乎无人讨论，属于「做了没说」；在车展现场，这是比 540 kW 更适合对家庭客讲的一句话。</strong></span><a class="src" href="https://marketeeronline.co/archives/504577" target="_blank">Marketeer 12/3（自研芯片）</a></li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3>Pantip（泰国最大论坛）</h3>
+        <ul>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>L05 定价成为当日第一讨论点，核心不是「贵不贵」而是「和 G6 差 1 万怎么选」。</strong>已出现的三类问法：① L05 空间更大但少了什么配置；② G6 是否会有清库存优惠；③ 两款车谁的二手残值更好。<strong>这是典型的「产品线内耗」讨论——不是对产品不满，而是对「该买哪台」没有官方答案。</strong>另有用户把 L05 1,199,000 与 Honda HR-V MY2026 顶配 1,207,000 并列，问「同价买纯电还是混动」，说明车展客流已经在做跨动力对比。</span><a class="src" href="https://pantip.com/search?q=XPENG%20L05" target="_blank">Pantip</a></li>
+          <li><span class="text"><strong>正面：</strong>L03 的 899,000 仍被当作「配置／价格比」参照点，讨论集中在「这个价位能否买到 800V 与智驾」；G9L 讨论转向 5C 充电、6 座布局与后轮转向的日常可用性，泰印同步上市后被部分用户解读为「备件会更好等」。</span><a class="src" href="https://pantip.com/search?q=XPENG" target="_blank">Pantip</a></li>
+          <li><span class="text"><strong>负面／质疑：</strong>延续两条主线——①「规格写 540 kW、泰国桩跑不到」（源自 11/22 评测专文被转发）；② L03 被放进 MG S5 EV PLUS（619,900–799,900）与 MG4 X LR（<strong>特价 669,900</strong>）的价格对照里问「还值不值 899,000」。<strong>新增第三类质疑：2,390,000 与 2,399,000 两个价格在不同媒体上并存，被拿来当「官方口径混乱」的证据。</strong></span><a class="src" href="https://pantip.com/search?q=XPENG%20G9L" target="_blank">Pantip</a></li>
+          <li><span class="text"><strong>关注点转移：</strong>「年底前买会不会更划算」仍是高频问句，车展开幕后新增一层对照——<strong>论坛开始把 NEVO／CHERY／Honda 的车展折扣截图与 L03 的 899,000 并列，问「小鹏为什么不参加车展促销」</strong>；同时「3 倍目标 = 两个月交 5,600 辆」被引用为「能不能按时到车」的新论据。这两条都不利于短期成交，需要官方口径统一回应（税档锁价 vs 折扣的差别）。</span><a class="src" href="https://pantip.com/search?q=XPENG" target="_blank">Pantip</a></li>
+          <li><span class="text"><span class="badge badge-new">12/4 新增</span> <strong>车展现场讨论的重心从「L05 贵不贵」转向「3,000 台订单交不交得出来」。</strong>典型问法：① 现在下订能不能在 12 月 31 日前上牌（赶税档）；② 若 1 月才交车，价格按旧税档还是新税档；③ L05 与 G6 差价 1 万，销售到底推荐哪台。<strong>这三问的共同点是对「确定性」的追价，而不是对产品的不满——官方若能给出「12 月内下单、锁定当前价格与交付窗口」的书面条款，可直接把这三问转成成交理由。</strong></span><a class="src" href="https://pantip.com/search?q=XPENG%20L05" target="_blank">Pantip</a></li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3>Facebook 汽车社群</h3>
+        <ul>
+          <li><span class="text"><strong>价格争议：</strong>焦点稳定在「G9L 值不值得这个价」，竞品参照系是 ZEEKR 7X / Deepal S07 而非传统豪华；DENZA D9 分期月供表上线后，<strong>评论区开始直接比「月供差多少」而非「车价差多少」</strong>——对我方不利的比较框架，因为我方尚无公开月供口径。</span><a class="src" href="https://pantip.com/search?q=XPENG" target="_blank">社群检索</a></li>
+          <li><span class="text"><strong>提车与售后：</strong>交付帖仍以展厅提车照为主，反馈集中在配件等待时间；「加订抢交付」消息被部分车主用来追问「我的车能不能提前到」，<strong>叠加今日洪水减产新闻，交付排期透明度正在变成服务口碑的核心议题</strong>。MG 的「电池终身质保 + มอก. 认证 + 泰国产」三件套持续被拿来对比。</span><a class="src" href="https://pantip.com/search?q=XPENG" target="_blank">社群检索</a></li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3>YouTube 泰国汽车媒体评测</h3>
+        <ul>
+          <li><span class="text"><strong>内容方向：</strong>G9L 评测已从「规格介绍」转向「本地可用性验证」——Autotirechecking 11/22 的 540 kW 实测对照、Thairath 11/21 的实拍评测均已上线。G6 / X9 头部评测播放量维持在数十万量级（Autolife Thailand、Spin9），<strong>本期未逐条重抓播放量，不写具体数字</strong>。</span><a class="src" href="https://www.youtube.com/results?search_query=XPENG+G9L+%E0%B8%A3%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%A7" target="_blank">YouTube</a></li>
+          <li><span class="text"><strong>好评点：</strong>底盘质感、续航实测达成率、充电速度（在能跑满的桩上）；<strong>批评点：</strong>充电网络覆盖、配件等待、UI 本地化（泰语语音指令）。<strong>12 月车展前后「豪华 MPV 横评」类内容将集中上线</strong>（Li MEGA／DENZA D9／VOYAH DREAM／X9），需提前准备对比素材。</span><a class="src" href="https://www.youtube.com/results?search_query=XPENG+G6+%E0%B8%A3%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%A7" target="_blank">YouTube</a></li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3>Instagram 用户动态</h3>
+        <ul>
+          <li><span class="text"><strong>标签量级：</strong>需登录无法外部核验，不写死数字；可见帖文仍以展厅交付照与车主自拍为主，UGC 长尾薄于 ZEEKR（5,951 辆保有量）阶段。G9L 发布带来媒体／KOL 转发，尚未转化为车主内容。</span><a class="src" href="https://www.instagram.com/explore/tags/xpengthailand/" target="_blank">IG</a></li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3>整体舆情评估</h3>
+        <div class="sentiment-box">
+          <span class="sentiment-tag">🟡 中性偏正面（三条新资产可用，但本地化叙事与内部分线同时承压）</span><br>
+          今天我方第一次拿到「区域交付数据」这种硬证据：<strong>清迈累计 500 辆</strong>证明外府不只是卖车、还能交付；配合车展 <strong>3,000 辆订单目标</strong>与<strong>自研芯片</strong>落地，三条资产共同回答了家庭客最在意的「买了以后谁管我」。但同一时间，<strong>Toyota 把「80 多款进口 BEV 单车月均 200 辆」公开定性为产业价值问题并支持加税</strong>，让「不本地化」从成本劣势变成叙事劣势——<strong>我方五款车分摊一个渠道，正好落在被点名的区间里。</strong><br><br>
+          <strong>正面信号：</strong>① G9L 泰印同步上市，全球化叙事可用；② 官方价 2,399,000 已确认（ULTRA / Turin / 585 PS / 110 kWh / DC 540 kW），产品参数在 240 万带具竞争力；③ 追加进口量约等于全年交付量，供给端不再是瓶颈；④ 2026 年销量目标为去年 3 倍，是官方首次量化；⑤ 拉玛 2 展厅 + 服务中心开业，售后密度实质改善；⑥ G6 累计 3,218 辆、X9 累计 2,225 辆，MPV 细分仍在站；⑦ BEV 累计渗透率 30.31%、EV 注册同比 +28%，大盘仍上行；⑧ 中系份额升至 32%，品类信任度整体抬升；⑨ 车展订单目标 3,000 辆（去年 3 倍）已对外公布；⑩ 清迈累计交付破 500 辆，是首个可量化的外府交付证据；⑪ 自研芯片进入量产叙事（算力更高、成本更低，利于后续 OTA 与备件定价）。<br><br>
+          <strong>风险点：</strong>① <strong>价格口径不统一（2,390,000 vs 2,399,000）正在被当作可信度问题消费</strong>，需今日内统一对外表述；② 「2027 必涨」预期已被自家表态坐实，若 12 月交付不及预期将同时打击订单与口碑；③ <strong>10 月全国产量 -35%（洪水）后 12 月全行业补库存，清关/上牌拥堵是共性风险，我方「赶在税改前交付」的承诺最容易被卡在这里</strong>；④ 540 kW 是可被实测的公开承诺，本地桩跑不满则质疑自我强化；⑤ 豪华 MPV 带四方混战（Li MEGA 待定价 / DENZA D9 月供表 / VOYAH DREAM 约 259 万 / X9），X9 独占叙事消失；⑥ 月供比较框架对我方不利（DENZA 已有逐档月供表，我方无公开口径）；⑦ <strong>本地化队列已排满：LEPAS 启动 L6 组装、Benz 全系 CKD、CHANGAN 100 亿铢、日系 1,340 亿铢——我方建厂仍无时间表，2027 年 35% 税档的成本劣势正被制度化</strong>；⑧ 渠道铺开速度落后（理想 3 店起步、2027 年 6 店）；⑨ Motor Expo 声量极度拥挤；⑩ <strong>L05 与 G6 同价重叠（1,199,000 vs 1,189,000）</strong>——产品线补齐的同时引入内部替代，若不分线，12 月订单总量可能不增；⑪ <strong>行业口径已把「CBU 进口、单车月均 200 辆」定性为产业价值问题（Toyota 12/4 公开表态支持加税），我方五款车分摊一渠道正落在该区间</strong>，本地化缺位从成本问题升级为叙事合法性问题；⑫ 车展 3,000 张订单需在 13 天内完成（日均 230 张），金融审批与交付排期是硬约束。
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    数据截至 2026-12-04（曼谷时间）｜销量为 Toyota Motor Thailand 12/4 官方简报口径（1–10 月 572,000 辆 / BEV 185,000 辆 / xEV 329,000 辆 / HEV 126,000 辆，全年预测 705,000–706,000 辆）；陆运厅注册口径 1–10 月 606,387 辆（11/14 发布）。11 月月度数据（注册与批发）均未发布，本报告未做外推｜汇率取自 open.er-api.com（2026-12-04 00:02 UTC：USD/CNY 6.6735 / USD/THB 33.8395 / THB/CNY 0.19721）<br>
+    本报告仅采信已取得文章级来源的数据；标题级信息已逐条标注「标题级」，未重抓核验的项目标注「本期未核验」｜生成：Hermes Agent 日报任务
+  </div>
+
+</div>
+</body>
+</html>
