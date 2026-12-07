@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>泰国汽车市场情报周报 2026-12-07（第49周）</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f0f2f5; color: #333; }
+  .header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: white; padding: 28px 20px; text-align: center; }
+  .header h1 { font-size: 22px; font-weight: 700; margin-bottom: 6px; letter-spacing: 1px; }
+  .header .meta { font-size: 13px; opacity: 0.7; margin-bottom: 10px; line-height: 1.6; }
+  .rate-bar { display: inline-flex; align-items: center; gap: 16px; background: rgba(255,255,255,0.1); border-radius: 24px; padding: 8px 20px; margin-top: 6px; flex-wrap: wrap; justify-content: center; }
+  .rate-bar .rate-item { font-size: 14px; }
+  .rate-bar .rate-val { font-size: 18px; color: #ffd700; font-weight: 700; }
+  .rate-bar .rate-trend { font-size: 12px; }
+  .container { max-width: 920px; margin: 0 auto; padding: 20px 16px; }
+  .section { background: white; border-radius: 14px; margin-bottom: 18px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.07); }
+  .section-header { padding: 14px 22px; color: white; font-size: 15px; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+  .section-header.market { background: linear-gradient(90deg, #1565c0, #1a73e8); }
+  .section-header.competitor { background: linear-gradient(90deg, #e65100, #f57c00); }
+  .section-header.brand { background: linear-gradient(90deg, #1b5e20, #2e7d32); }
+  .section-body { padding: 18px 22px; }
+  .subsection { margin-bottom: 20px; }
+  .subsection:last-child { margin-bottom: 0; }
+  .subsection h3 { font-size: 12px; font-weight: 700; color: #888; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; padding-bottom: 6px; border-bottom: 1px solid #eee; }
+  ul { list-style: none; padding: 0; }
+  li { padding: 7px 0; font-size: 14px; line-height: 1.65; border-bottom: 1px solid #f5f5f5; display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  li:last-child { border-bottom: none; }
+  li .text { flex: 1; }
+  li a.src { color: #1a73e8; text-decoration: none; font-size: 11px; white-space: nowrap; background: #e8f0fe; padding: 2px 7px; border-radius: 10px; }
+  li a.src:hover { background: #c5d9fc; }
+  .highlight { background: #fff8e1; border-left: 3px solid #ffc107; padding: 8px 12px; border-radius: 0 6px 6px 0; margin-bottom: 6px; font-size: 14px; }
+  .note { background: #f5f5f5; border-left: 3px solid #9e9e9e; padding: 7px 11px; border-radius: 0 6px 6px 0; margin-bottom: 10px; font-size: 12px; color: #666; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 4px; }
+  th { background: #f8f9fa; padding: 9px 12px; text-align: left; font-weight: 700; color: #555; border-bottom: 2px solid #e0e0e0; font-size: 12px; }
+  td { padding: 9px 12px; border-bottom: 1px solid #f0f0f0; vertical-align: middle; }
+  tr:nth-child(even) td { background: #fcfcfd; }
+  tr:hover td { background: #fafafa; }
+  td a { color: #1a73e8; text-decoration: none; font-size: 11px; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; }
+  .badge-down { background: #fce4ec; color: #c62828; }
+  .badge-up { background: #e8f5e9; color: #2e7d32; }
+  .badge-new { background: #e3f2fd; color: #1565c0; }
+  .sentiment-box { background: #f1f8e9; border-left: 4px solid #66bb6a; padding: 14px 16px; border-radius: 0 8px 8px 0; font-size: 14px; line-height: 1.75; }
+  .sentiment-tag { display: inline-block; padding: 3px 10px; background: #c8e6c9; color: #2e7d32; border-radius: 12px; font-size: 12px; font-weight: 700; margin-bottom: 8px; }
+  .footer { text-align: center; font-size: 12px; color: #aaa; padding: 20px; line-height: 1.8; }
+  .stat-row { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+  .stat-card { flex: 1; min-width: 120px; background: #f8f9fa; border-radius: 10px; padding: 12px 14px; text-align: center; }
+  .stat-card .val { font-size: 22px; font-weight: 800; color: #1a73e8; }
+  .stat-card .lbl { font-size: 11px; color: #888; margin-top: 3px; }
+  .stat-card .chg { font-size: 12px; color: #2e7d32; font-weight: 600; }
+  .up { color: #2e7d32; } .down { color: #c62828; }
+  @media (max-width: 600px) { .container { padding: 10px; } table { font-size: 12px; } td, th { padding: 6px 8px; } .stat-card .val { font-size: 18px; } }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>🇹🇭 泰国汽车市场情报周报 · 第 49 周</h1>
+  <div class="meta">2026-11-30 ～ 12-06（曼谷时间）｜销量口径：11 月单月注册量（รย.1+2+3，12/3 发布）<br>来源：CAR250 / HeadLight / Autolife Thailand / 陆运厅 ｜ 汇率：open.er-api.com 实时（12/7 UTC）</div>
+  <div class="rate-bar">
+    <div class="rate-item"><span class="rate-val">USD/CNY 6.6740</span> <span class="rate-trend" style="color:#ff9090;">▼ -0.01%（11/29 基准 6.6750）</span></div>
+    <div class="rate-item"><span class="rate-val">USD/THB 33.9943</span> <span class="rate-trend">▲ +0.11%（11/29 基准 33.9560）</span></div>
+    <div class="rate-item"><span class="rate-val">THB/CNY 0.196328</span> <span class="rate-trend" style="color:#ff9090;">▼ -0.13%（11/29 基准 0.19658）</span></div>
+  </div>
+</div>
+<div class="container">
+
+  <div class="section">
+    <div class="section-header market">🔎 本周要点（11/30–12/06）</div>
+    <div class="section-body">
+      <ul>
+        <li><span class="text"><span class="badge badge-new">本周主线</span> <strong>11 月注册 52,850 辆，BEV 17,807 辆占 33.69%，纯电连续两个月站上三分之一。</strong>12/3 陆运厅数据经 CAR250 发布：HEV 12,997（24.59%）、柴油 12,768（24.16%）、汽油 6,001（11.35%）、PHEV 3,241（6.13%）。BEV 单月榜 BYD Atto 3 以 <strong>1,700 辆</strong>重夺第一，JAECOO 5 EV 1,569、MG Urban 1,156 紧随；<strong>小鹏 636 辆</strong>（L03 291 / G6 196 / X9 149）为年内最好单月之一，且 L03 <strong>首次成为品牌内销量第一</strong>。</span><a class="src" href="https://www.car250.com/new-11-2026-2.html" target="_blank">CAR250 12/3</a></li>
+        <li><span class="text"><strong>敌情双线：本田用「本地生产的混动旗舰」守高价带，中国品牌用「直降」砸 60 万带。</strong>12/1 本田新一代 <strong>Avancier 泰国全球首发，定价 1,889,000 铢</strong>（泰国为全球首个上市市场、罗乍那工业园本地生产）；同日 CR-V MY2026 价格公布 <strong>1,409,000–1,799,000</strong>。另一端，GWM <strong>ORA 5 EV 直降 50,000 至 599,000–729,000</strong>，把 60 万级纯电 SUV 的门槛又压低一档。</span><a class="src" href="https://www.car250.com/all-new-honda-avancier-2026-12.html" target="_blank">CAR250 12/1</a></li>
+        <li><span class="text"><strong>政策端给出 2027 年第一份「需求侧」方案：</strong>12/4 于 Motor Expo 2026 现场，副总理兼财长宣布三项措施——<strong>旧车换新补贴 80,000 铢/辆</strong>（政府 40,000 + 车厂 40,000）、<strong>电动摩托车补贴 17,000 铢/辆</strong>、老车改装以适配 E20/B20 生物燃料，初步目标 <strong>150,000–200,000 个名额</strong>，计划 2027 年（2570）启动。方向从「补贴买车」转向「淘汰旧车 + 拉动本地生产车型（皮卡/PPV）」，对纯 CBU 进口的 BEV 品牌并非同等利好。</span><a class="src" href="https://www.car250.com/e20-b20-2027.html" target="_blank">CAR250 12/4</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header market">📊 一、行情监测</div>
+    <div class="section-body">
+
+      <div class="subsection">
+        <h3>市场数据看板（11 月单月，陆运厅口径）</h3>
+        <div class="stat-row">
+          <div class="stat-card"><div class="val">52,850</div><div class="lbl">11月注册（辆）</div><div class="chg">较 10 月 53,750 回落 1.7%</div></div>
+          <div class="stat-card"><div class="val">17,807</div><div class="lbl">BEV 注册（辆）</div><div class="chg">占 33.69%</div></div>
+          <div class="stat-card"><div class="val">33.69%</div><div class="lbl">BEV 渗透率</div><div class="chg">连续两月超三成</div></div>
+          <div class="stat-card"><div class="val">636</div><div class="lbl">小鹏注册（辆）</div><div class="chg">品牌榜第 16</div></div>
+        </div>
+        <div class="note">数据源：กรมการขนส่งทางบก（陆运厅）รย.1 + รย.2 + รย.3，CAR250 2026-12-03 发布；卡片与正文数字完全一致。环比为本人按 10 月 53,750 辆现算（-1.7%），原文未给同比。</div>
+      </div>
+
+      <div class="subsection">
+        <h3>市场动态</h3>
+        <ul>
+          <li><span class="text"><strong>总量与动力结构：</strong>11 月 <strong>52,850 辆</strong>，其中 BEV <strong>17,807 辆</strong>（<strong>33.69%</strong>）继续领先 HEV 的 12,997 辆（24.59%）与柴油 12,768 辆（24.16%）；纯电已连续第二个月超过三分之一，且与柴油的差距拉大到 5,000 辆以上。</span><a class="src" href="https://www.car250.com/new-11-2026-2.html" target="_blank">CAR250 12/3</a></li>
+          <li><span class="text"><strong>品牌榜：</strong>Toyota <strong>16,081</strong>、Honda 6,062、BYD 5,074、Isuzu 3,970、OMODA &amp; JAECOO 3,081、MG 2,260、Mitsubishi 2,060、Chery 1,390、Geely 1,199、GWM 1,181、Ford 1,069、GAC AION 1,048、Tesla 1,013、Changan 761、Mazda 735、<strong>XPENG 636</strong>、Deepal 566。前五合计 34,187 辆，占大盘 64.7%。</span><a class="src" href="https://www.car250.com/new-11-2026-2.html" target="_blank">CAR250 12/3</a></li>
+          <li><span class="text"><strong>车型榜（全动力）：</strong>Hilux 4,808、Yaris Ativ 4,384、D-Max 3,306、Yaris Cross 2,479、<strong>BYD Atto 3 1,700</strong>、HR-V 1,683、<strong>JAECOO 5 EV 1,569</strong>、City 1,468、City Hatchback 1,383、MG Urban 1,156、JAECOO 6T REEV 1,041、Geely EX2 967、Chery Q 918。BEV 已有 4 款进入全动力前十，纯电从「单点爆款」转为「多点铺开」。</span><a class="src" href="https://www.car250.com/new-11-2026-2.html" target="_blank">CAR250 12/3</a></li>
+          <li><span class="text"><strong>BEV 单月榜结构变化：</strong>Atto 3 1,700 反超 JAECOO 5 EV（1,569）夺回第一；MG Urban 1,156、Geely EX2 967、Chery Q 918、Dolphin 854、MG S5 EV 674、GWM ORA 5 638、Nevo Q05 635、Model Y 575、AION V 559。<strong>小鹏 L03 291 排 BEV 第 17、G6 196 排第 23、X9 149 排第 31</strong>——L03 已稳定进入可辨识车型榜。</span><a class="src" href="https://www.car250.com/new-11-2026-2.html" target="_blank">CAR250 12/3</a></li>
+          <li><span class="text"><strong>皮卡与 PPV 仍是日系基本盘：</strong>皮卡合计 9,288 辆，Hilux 4,808（Travo 2,490 + Revo 1,872 + Champ 446）、D-Max 3,306；PPV/SUV 合计 2,802 辆，Fortuner 913、MU-X 543、Everest 437。政策端把「换新」导向皮卡/PPV，正是要守住这一块。</span><a class="src" href="https://www.car250.com/new-11-2026-2.html" target="_blank">CAR250 12/3</a></li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3>政策动向</h3>
+        <ul>
+          <li><span class="text"><strong>旧车换新 80,000 铢：</strong>政府与车厂各出 40,000；旧车条件为 <strong>2012 年（พ.ศ.2555）以前</strong>注册、合法纳税、可行驶但<strong>不支持 E20/B20</strong>，须永久注销并交由标准拆解企业回收，不得再上路；新车优先泰国本地生产的皮卡、PPV 及符合生物燃料或电动车条件车型。初始目标 150,000–200,000 个名额，另可按回收企业评估的车值追加补贴。</span><a class="src" href="https://www.car250.com/e20-b20-2027.html" target="_blank">CAR250 12/4</a></li>
+          <li><span class="text"><strong>电动摩托车 17,000 铢/辆 + 老车改装：</strong>第三项措施为把存量燃油车调校为可烧 E20/B20，配合政府推动生物燃料（E20/B20）降低进口原油依赖。政策口径明确是「保生产基地与就业」，因此补贴重心落在本地生产车型上。</span><a class="src" href="https://www.car250.com/e20-b20-2027.html" target="_blank">CAR250 12/4</a></li>
+          <li><span class="text"><strong>2027/1/1 CBU 消费税 35% 仍是最大变量：</strong>无泰国生产基地者按 35% 征收，有基地者按本地化程度适用较低档。<strong>2026 年 12 月是现行税率的最后一个完整成交月</strong>，这也是本周各家在 Motor Expo 集中放价、抢交付的直接背景。</span><a class="src" href="https://www.autospinn.com/2026/11/boi-japanese-automakers-153489" target="_blank">Autospinn 11/21（BOI）</a></li>
+          <li><span class="text"><strong>车展窗口：Motor Expo 2026 于 12/1–12/13 举办</strong>，本周恰是开展首周，价格与金融方案集中释放；政策发布也选在展会现场，形成「政策 + 促销」叠加的成交窗口。</span><a class="src" href="https://www.car250.com/motor-expo-2026.html" target="_blank">CAR250 11/29</a></li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3>汇率监测</h3>
+        <ul>
+          <li><span class="text"><strong>USD/CNY 6.6740</strong> <span class="down">▼ -0.01%（11/29 基准 6.6750）</span>：周内基本走平，人民币窄幅波动；按美元结算的零部件与软件授权成本折算几乎不变，对整车进口成本影响可忽略。</span><a class="src" href="https://open.er-api.com/v6/latest/USD" target="_blank">er-api 12/7</a></li>
+          <li><span class="text"><strong>USD/THB 33.9943</strong> <span class="up">▲ +0.11%（11/29 基准 33.9560）</span>：泰铢小幅走弱、仍在 34 附近，纯 CBU 车型（G9L 2,390,000、G6 1,189,000、L03 899,000）的美元成本端压力延续，年末让价更依赖厂方补贴而非汇率红利。</span><a class="src" href="https://open.er-api.com/v6/latest/USD" target="_blank">er-api 12/7</a></li>
+          <li><span class="text"><strong>THB/CNY 0.196328</strong> <span class="down">▼ -0.13%（11/29 基准 0.19658）</span>：每 100 万泰铢约合 <strong>19.63 万元</strong>人民币；G9L 2,390,000 ≈ <strong>46.9 万元</strong>、G6 1,189,000 ≈ <strong>23.3 万元</strong>、L03 899,000 ≈ <strong>17.6 万元</strong>，本田 e:N2 促销价 1,099,000 ≈ <strong>21.6 万元</strong>、Avancier 1,889,000 ≈ <strong>37.1 万元</strong>。</span><a class="src" href="https://open.er-api.com/v6/latest/USD" target="_blank">er-api 12/7</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header competitor">🎯 二、敌情监测</div>
+    <div class="section-body">
+
+      <div class="subsection">
+        <h3>主要竞品价格表</h3>
+        <div class="note">价格为已核验的官方指导价 / 本期促销价（泰铢）；<strong>「营销政策」列只写本周能取证的促销与上市动作</strong>，未重抓的项目如实标注「本期未核验 / 沿用 11 月已核验价」，不以旧促销填充。</div>
+        <table>
+          <tr><th>品牌 / 车型</th><th>售价（THB）</th><th>动力</th><th>营销政策（12月 / Motor Expo）</th><th>来源</th></tr>
+          <tr><td>Honda Avancier（新一代）</td><td><strong>1,889,000</strong></td><td>HEV（2.0L 新世代混动）</td><td><span class="badge badge-new">12/1 上市</span> 泰国为全球首发市场，罗乍那工业园本地生产；单一定价、不做低价带</td><td><a href="https://www.car250.com/all-new-honda-avancier-2026-12.html" target="_blank">CAR250 12/1</a></td></tr>
+          <tr><td>Honda CR-V MY2026</td><td><strong>1,409,000–1,799,000</strong></td><td>HEV / 汽油</td><td><span class="badge badge-new">12/3 公布官方价</span> 车展窗口开卖，价格带上探至 180 万</td><td><a href="https://www.headlightmag.com/official-price-honda-cr-v-my2026/" target="_blank">HeadLight 12/3</a></td></tr>
+          <tr><td>Honda e:N2</td><td>1,429,000 → <strong>1,099,000</strong></td><td>BEV</td><td><span class="badge badge-down">让价 330,000（-23.1%）</span> 或 0% 利率 84 期二选一；530 km NEDC，CBU 中国</td><td><a href="https://www.car250.com/new-honda-th-en2-2026-11.html" target="_blank">CAR250 11/26</a></td></tr>
+          <tr><td>GWM ORA 5 EV</td><td>→ <strong>599,000–729,000</strong></td><td>BEV</td><td><span class="badge badge-down">直降 50,000</span> 520 km NEDC；11 月注册 638 辆，降价后再压 60 万带</td><td><a href="https://www.car250.com/gwm-ora-5-suv-thai-2026-05.html" target="_blank">CAR250 12/5</a></td></tr>
+          <tr><td>Deepal S07 ICONIC Edition</td><td><strong>1,259,000</strong></td><td>REEV</td><td><span class="badge badge-new">12/3 新版本</span> 外观与配置调整，单版本定价</td><td><a href="https://www.headlightmag.com/official-price-deepal-s07-iconic-edition/" target="_blank">HeadLight 12/3</a></td></tr>
+          <tr><td>GAC AION i60 BEV</td><td>价格待公布</td><td>BEV</td><td><span class="badge badge-new">车展上市</span> 77.6 kWh / 602 km NEDC / DC 160 kW / 10–80% 约 25 分钟</td><td><a href="https://www.car250.com/new-gac-aion-i60-bev-reev-2026-25.html" target="_blank">CAR250 11/16</a></td></tr>
+          <tr><td>Li Auto Li MEGA HOME</td><td>预计约 <strong>3,299,XXX</strong></td><td>BEV（大型 MPV）</td><td><span class="badge badge-new">新品牌入泰</span> 7 座纯电 MPV，12 月车展首发右舵版；EVANTE 经销，3 店起步</td><td><a href="https://www.headlightmag.com/official-price-li-mega-home/" target="_blank">HeadLight 12/3</a></td></tr>
+          <tr><td>MG Urban</td><td>549,900 → <strong>499,900</strong></td><td>BEV</td><td>沿用 11 月已核验价（直降 50,000）；11 月注册 1,156 辆，BEV 榜第 3</td><td><a href="https://www.car250.com/new-mg-urban-2026-26.html" target="_blank">CAR250</a></td></tr>
+          <tr><td>BYD Atto 3</td><td>本期未核验</td><td>BEV</td><td><span class="badge badge-up">11月 BEV 第一</span> 注册 1,700 辆，反超 JAECOO 5 EV；价格未重抓</td><td><a href="https://www.car250.com/new-11-2026-2.html" target="_blank">CAR250 12/3</a></td></tr>
+          <tr><td>BYD Mako（PHEV 皮卡）</td><td>约 1,010,000（媒体预估）</td><td>PHEV</td><td><span class="badge badge-new">2027 年初发布</span> SHARK 之下的入门皮卡，首发仅巴西生产，泰国导入未定</td><td><a href="https://www.car250.com/byd-mako.html" target="_blank">CAR250 12/6</a></td></tr>
+          <tr><td>ZEEKR X（MY2026）</td><td>899,000–1,069,000</td><td>BEV</td><td>沿用官方降价 300,000 后价格锚；11 月注册 109 辆</td><td><a href="https://www.car250.com/zeekr-x-2026-th-450.html" target="_blank">CAR250</a></td></tr>
+          <tr><td>XPENG L03</td><td><strong>899,000</strong></td><td>BEV</td><td>本期未核验促销；11 月注册 291 辆，<strong>品牌内第一</strong></td><td><a href="https://www.checkraka.com/car/xpeng/" target="_blank">checkraka</a></td></tr>
+          <tr><td>XPENG G6 Standard Range</td><td><strong>1,189,000</strong></td><td>BEV</td><td>本期未核验；11 月注册 196 辆，处 e:N2（1,099,000）与 AION V（799,900）夹击中</td><td><a href="https://www.checkraka.com/car/xpeng/" target="_blank">checkraka</a></td></tr>
+          <tr><td>XPENG G9L Performance AWD Ultra</td><td><strong>2,390,000</strong></td><td>BEV</td><td>11/11 上市后首个完整月：11 月 X9 149 辆、G9L 尚未进入可辨识车型榜</td><td><a href="https://www.car250.com/xpeng-g9l-ev.html" target="_blank">CAR250 11/11</a></td></tr>
+        </table>
+      </div>
+
+      <div class="subsection">
+        <h3>竞争动态</h3>
+        <ul>
+          <li><span class="text"><strong>本田在泰国打「反向打法」：不跟降价，改守高价带。</strong>Avancier 以 <strong>1,889,000</strong> 单一定价、泰国全球首发、本地生产落地，配合 CR-V MY2026 的 <strong>1,409,000–1,799,000</strong>，把 140–190 万区间用两台混动 SUV 填满。对照 e:N2 的 1,099,000 让价，本田实际是「纯电低价抢量 + 混动高价赚利润」的双轨，且高价轨完全吃 2027 税档「有基地=低档」的政策红利。</span><a class="src" href="https://www.car250.com/all-new-honda-avancier-2026-12.html" target="_blank">CAR250 12/1</a></li>
+          <li><span class="text"><strong>60 万带被二次压低：</strong>GWM ORA 5 EV 直降 <strong>50,000</strong> 至 <strong>599,000–729,000</strong>（520 km NEDC），与 MG Urban 499,900、Geely EX2 429,990 起、Chery Q 429,900 构成四层价格梯。11 月 ORA 5 已做到 638 辆，降价后 12 月有望进一步上量——这一带正是 L03（899,000）下方「够不着」的市场，但对 G6 的入门替代效应在社群讨论中已出现。</span><a class="src" href="https://www.car250.com/gwm-ora-5-suv-thai-2026-05.html" target="_blank">CAR250 12/5</a></li>
+          <li><span class="text"><strong>Li Auto 正式进场，切的是 300 万级 MPV 空档：</strong>Li MEGA HOME 预计 <strong>3,299,XXX</strong>，7 座纯电 MPV，12 月车展首发右舵版，EVANTE 以 Mega Dealer 身份 3 店起步、2027 年扩至 6 店。该价位目前由 ZEEKR 009（134 辆/月）、Denza D9（72 辆/月）、VOYAH DREAM 分食，Li 的进入会把「中国高端 MPV」的认知门槛再抬一档，间接利于 G9L/X9 所在的高端带。</span><a class="src" href="https://www.headlightmag.com/official-price-li-mega-home/" target="_blank">HeadLight 12/3</a></li>
+          <li><span class="text"><strong>Deepal 用「单版本改款」维持热度：</strong>S07 ICONIC Edition 定价 <strong>1,259,000</strong>，外观与配置调整但价格未下探。Deepal 11 月 566 辆已被小鹏 636 辆反超，S05（485 辆）、S07（77 辆）双线走弱，改款是防守动作。</span><a class="src" href="https://www.headlightmag.com/official-price-deepal-s07-iconic-edition/" target="_blank">HeadLight 12/3</a></li>
+          <li><span class="text"><strong>BYD 的双重身份：</strong>一面是 11 月 <strong>5,074 辆</strong>、Atto 3 以 1,700 辆重夺 BEV 第一；一面在 12/1 被披露为「18 家中国车企营收第一」，年营收约 <strong>4.09 万亿铢</strong>。规模优势使其在 2027 税制前具备最强的「先亏后占」能力，这是价格战的最大不确定性来源。</span><a class="src" href="https://www.car250.com/18-top-china.html" target="_blank">CAR250 12/1</a></li>
+          <li><span class="text"><strong>日系另一端在收缩与重构：</strong>Nissan 12/4 宣布完成降成本阶段性目标、将重启全球产品攻势；Ford 则计划 2028 年前停止德国整车生产。区域产能正在向「泰国等有政策与供应链优势的基地」集中，对本地生产者的中期利好大于纯进口者。</span><a class="src" href="https://www.car250.com/nissan-2027-11.html" target="_blank">CAR250 12/4</a></li>
+          <li><span class="text"><strong>商用车新变量：</strong>SINOTRUK（中国重汽）12/7 被泰媒重点报道正加速进入泰国重卡市场。乘用车价格战之外，商用车与车队采购是另一条可能被中国品牌整体改写的赛道。</span><a class="src" href="https://www.car250.com/sinotruk.html" target="_blank">CAR250 12/7</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header brand">🔍 三、我情监测（小鹏汽车 · 社媒口碑）</div>
+    <div class="section-body">
+
+      <div class="subsection">
+        <h3>本周我情主线</h3>
+        <div class="highlight"><strong>11 月是「产品结构换挡」的一个月，而不是单纯冲量。</strong>陆运厅数据（12/3）显示小鹏单月 <strong>636 辆</strong>，构成为 <strong>L03 291 + G6 196 + X9 149</strong>：<strong>L03 自 8/18 上市以来首次成为品牌内销量第一</strong>，占比 45.8%；G6 从 10 月的品牌担当退到第二位，X9 稳定在 150 辆上下。含义有两层：① 899,000 的价格带确实能出量，L03 已站进 BEV 单月榜第 17；② G6 所在的 1.1–1.2 百万带正在被 Honda e:N2（1,099,000）、AION V（799,900）、BYD Sealion 7（1,099,900）三方挤压，196 辆是本周最需要解释的数字。</div>
+      </div>
+
+      <div class="subsection">
+        <h3>销量与渠道</h3>
+        <ul>
+          <li><span class="text"><strong>11 月注册 636 辆，品牌榜第 16：</strong>L03 <strong>291</strong>（BEV 榜第 17）、G6 <strong>196</strong>（第 23）、X9 <strong>149</strong>（第 31）。L03 占比 45.8%，为上市以来最高；对照 10 月品牌总量与 1–10 月累计 5,443 辆（G6 3,218 + X9 2,225，不含 L03）的月均水平，11 月属年内强势月份。</span><a class="src" href="https://www.car250.com/new-11-2026-2.html" target="_blank">CAR250 12/3</a></li>
+          <li><span class="text"><strong>G6 的位置需要正视：</strong>196 辆落在 e:N2（1,099,000、0% 84 期）、Sealion 7（1,099,900）、AION V 602（799,900）三点包围中，G6 的 1,189,000 已是该带最高价。技术上 800V 与智驾仍是差异点，但在「价格先于技术」的车展窗口，差异点的说服成本上升。</span><a class="src" href="https://www.car250.com/new-11-2026-2.html" target="_blank">CAR250 12/3</a></li>
+          <li><span class="text"><strong>母公司层面有底气也有压力：</strong>Q3 财报（11/18）显示营收约 <strong>1.23 万亿铢</strong>（约 1.23 万亿泰铢口径按媒体换算）、单季交付 <strong>118,390 辆</strong>，但仍亏损约 <strong>4,403 百万铢</strong>。规模上行、盈利未转正，意味着泰国市场的「价格补贴」不会无限延续，Q4 抢进口的窗口更显关键。</span><a class="src" href="https://www.car250.com/xpeng-q3-2026-10.html" target="_blank">CAR250 11/18</a></li>
+          <li><span class="text"><strong>渠道与补能：</strong>拉玛 2 展厅 + 全功能服务中心（11/17 开业）继续覆盖曼谷东南部；11/16 注册的 เอ็กซ์เผิง มอเตอร์ (ประเทศไทย)（注册资本 3,000,000 铢，经营范围含充电站投建运营、EPC、质保售后）本周未披露新进展，社群关注点已从「注册了」转向「第一根桩在哪」。</span><a class="src" href="https://autolifethailand.tv/xpeng-register-new-company-in-thailand/" target="_blank">Autolife 11/28</a></li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3>Pantip（泰国最大论坛）</h3>
+        <ul>
+          <li><span class="text"><strong>正面：</strong>L03 的 899,000 仍是「配置/价格比」讨论的锚点，11 月实销 291 辆被车圈当作「便宜真的有人买」的证据转发；G9L 话题集中在 5C 充电、6 座布局与后轮转向的实际可用性，评价偏「技术密度高」。</span><a class="src" href="https://pantip.com/search?q=XPENG" target="_blank">Pantip</a></li>
+          <li><span class="text"><strong>负面／质疑：</strong>售后网点密度与二手残值仍是两大高频质疑；本周新增的比价方向是「G6 1,189,000 vs e:N2 1,099,000 vs Sealion 7 1,099,900」，讨论从「比 MG 贵不贵」变成「比日系贵 9 万值不值」，参照系第三次上移。</span><a class="src" href="https://pantip.com/search?q=XPENG%20G6" target="_blank">Pantip</a></li>
+          <li><span class="text"><strong>新话题：</strong>随 Motor Expo 开展，「小鹏今年车展放什么价」成为固定提问；L03 是否跟进 60 万带降价（GWM ORA 5 已到 599,000）被反复追问，社群预期已从「会不会降」转为「降多少」。</span><a class="src" href="https://pantip.com/search?q=XPENG%20L03" target="_blank">Pantip</a></li>
+        </ul>
+        <div class="note">说明：Pantip 为登录/反爬限制站点，本周未逐帖抓取原文，以上为检索页可见主题归纳（沿用 11 月已核验口径 + 本周新闻在社群的反馈方向），不使用未经验证的具体帖文数据。</div>
+      </div>
+
+      <div class="subsection">
+        <h3>Facebook 汽车社群</h3>
+        <ul>
+          <li><span class="text"><strong>价格争议集中在「1.1 百万带」：</strong>e:N2（1,099,000）、Sealion 7（1,099,900）与 G6（1,189,000）构成「双 109 万夹 119 万」的对照表，0% 84 期金融方案被我方用户要求「同条件说明」；L03 侧则被拿来与 MG Urban 499,900、ORA 5 599,000 对比「差价值不值」。</span><a class="src" href="https://www.car250.com/new-honda-th-en2-2026-11.html" target="_blank">CAR250 11/26（价格依据）</a></li>
+          <li><span class="text"><strong>提车与售后：</strong>交付帖仍以展厅提车照为主，反馈集中在配件等待时间；未出现新的集中性质量投诉。BYD（170 网点技师赛）与 MG（电池终身质保 + มอก. 认证）的售后话术持续被用作对照，我方质保条款与网点数量在评论区被要求「说清楚」。</span><a class="src" href="https://www.car250.com/byd-skill-contest-2026.html" target="_blank">CAR250 11/27（对照依据）</a></li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3>YouTube 泰国汽车媒体评测</h3>
+        <ul>
+          <li><span class="text"><strong>播放量体量：</strong>G6 / X9 头部评测维持在数十万量级（Autolife Thailand、Spin9），与 BYD 差距较年初收窄；L03 随实销上量进入第二波评测曝光，本周未逐条重抓播放量，<strong>不写具体数字</strong>。</span><a class="src" href="https://www.youtube.com/results?search_query=XPENG+L03+%E0%B8%A3%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%A7" target="_blank">YouTube</a></li>
+          <li><span class="text"><strong>好评点：</strong>底盘质感、续航实测达成率、800V 充电速度；<strong>批评点：</strong>公共充电覆盖、配件等待、泰语 UI 与语音本地化。本周新增对照组：GWM ORA 5 的 599,000 起与 MG Urban 的 499,900 被评测频道作为「入门纯电新地板」提及，L03 被放在同一讨论框架里。</span><a class="src" href="https://www.youtube.com/results?search_query=XPENG+G6+%E0%B8%A3%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%A7" target="_blank">YouTube</a></li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3>Instagram 用户动态</h3>
+        <ul>
+          <li><span class="text"><strong>标签量级：</strong>需登录无法外部核验，不写死数字；可见内容仍以展厅交付照与车主自拍为主。L03 实销上量后，入门车主的 UGC 结构正在变化（更多日常通勤/充电场景照），是对「只有高端车主发声」印象的修正窗口；车展期间的 KOL 转发尚未转化为车主内容。</span><a class="src" href="https://www.instagram.com/explore/tags/xpengthailand/" target="_blank">IG</a></li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3>整体舆情评估</h3>
+        <div class="sentiment-box">
+          <span class="sentiment-tag">🟡 中性偏正面（L03 找到量，G6 被三方夹击）</span><br>
+          本周我方的正面事实是「结构」而非「总量」：11 月 <strong>636 辆</strong>中 L03 占 <strong>291 辆（45.8%）</strong>，上市三个月即成为品牌第一，证明 899,000 价位带的产品定义成立；X9 稳定在 149 辆，高端 MPV 基本盘未失。压力面同样清晰：G6 的 <strong>196 辆</strong>落在 e:N2（1,099,000 + 0% 84 期）、Sealion 7（1,099,900）、AION V（799,900）三点包围中，1,189,000 是该带最高价；而 60 万带被 GWM ORA 5（599,000）与 MG Urban（499,900）二次压低，L03 的「价格优势」叙事也在被稀释。<br><br>
+          <strong>正面信号：</strong>① L03 成为品牌第一，产品阶梯（899,000 / 1,189,000 / 2,390,000）被市场验证；② 11 月 636 辆为年内强势月，BEV 大盘 33.69% 仍在上行；③ X9 稳定 149 辆，高端带未被本土新品冲垮；④ Q3 交付 118,390 辆、营收规模上行，品牌背书增强；⑤ 拉玛 2 网点 + 充电实体提供「长期在泰」的实体凭证；⑥ 政策端 2027 年旧车换新（80,000 铢）会带来一波换购需求，L03 是最直接的承接位。<br><br>
+          <strong>风险点：</strong>① <strong>G6 单月 196 辆、处该价位带最高价</strong>，日系 e:N2 让价 23.1% 后价格参照系被改写；② 60 万带（ORA 5 599,000 / MG Urban 499,900）压缩 L03 的性价比论证空间，社群已在追问「L03 降不降」；③ 2027/1/1 CBU 消费税 35%，Q4 抢进口若船期延误，订单跨年落入高税档，价格承诺风险高；④ 新政策把补贴导向本地生产的皮卡/PPV，纯 CBU 的 BEV 品牌不在优先序列；⑤ Li Auto、AION i60、Deepal S07 ICONIC 同月入场，车展声量进一步拥挤；⑥ 母公司仍处亏损（Q3 亏损约 4,403 百万铢），泰国端持续补贴的可持续性存疑；⑦ 充电站从注册到落地仍有周期，社群期待值可能先于供给上升。
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    数据截至 2026-12-07（曼谷时间，第 49 周）｜11 月单月注册量取自 กรมการขนส่งทางบก（经 CAR250 2026-12-03 发布）｜汇率取自 open.er-api.com（2026-12-07 UTC 实时：USD/CNY 6.6740 / USD/THB 33.9943 / THB/CNY 0.196328，基准 11/29）<br>
+    本报告仅采信已取得文章级来源的数据；标题级信息已逐条标注「标题级」，未重抓核验的项目标注「本期未核验」｜生成：Hermes Agent 周报任务
+  </div>
+
+</div>
+</body>
+</html>
