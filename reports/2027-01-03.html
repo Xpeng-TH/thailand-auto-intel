@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>泰国汽车市场情报日报 2027-01-03</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f0f2f5; color: #333; }
+  .header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: white; padding: 28px 20px; text-align: center; }
+  .header h1 { font-size: 22px; font-weight: 700; margin-bottom: 6px; letter-spacing: 1px; }
+  .header .meta { font-size: 13px; opacity: 0.7; margin-bottom: 10px; line-height: 1.6; }
+  .rate-bar { display: inline-flex; align-items: center; gap: 16px; background: rgba(255,255,255,0.1); border-radius: 24px; padding: 8px 20px; margin-top: 6px; flex-wrap: wrap; justify-content: center; }
+  .rate-bar .rate-item { font-size: 14px; }
+  .rate-bar .rate-val { font-size: 18px; color: #ffd700; font-weight: 700; }
+  .rate-bar .rate-trend { font-size: 12px; }
+  .container { max-width: 920px; margin: 0 auto; padding: 20px 16px; }
+  .section { background: white; border-radius: 14px; margin-bottom: 18px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.07); }
+  .section-header { padding: 14px 22px; color: white; font-size: 15px; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+  .section-header.market { background: linear-gradient(90deg, #1565c0, #1a73e8); }
+  .section-header.competitor { background: linear-gradient(90deg, #e65100, #f57c00); }
+  .section-header.brand { background: linear-gradient(90deg, #1b5e20, #2e7d32); }
+  .section-body { padding: 18px 22px; }
+  .subsection { margin-bottom: 20px; }
+  .subsection:last-child { margin-bottom: 0; }
+  .subsection h3 { font-size: 12px; font-weight: 700; color: #888; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; padding-bottom: 6px; border-bottom: 1px solid #eee; }
+  ul { list-style: none; padding: 0; }
+  li { padding: 7px 0; font-size: 14px; line-height: 1.65; border-bottom: 1px solid #f5f5f5; display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  li:last-child { border-bottom: none; }
+  li .text { flex: 1; }
+  li a.src { color: #1a73e8; text-decoration: none; font-size: 11px; white-space: nowrap; background: #e8f0fe; padding: 2px 7px; border-radius: 10px; }
+  li a.src:hover { background: #c5d9fc; }
+  .highlight { background: #fff8e1; border-left: 3px solid #ffc107; padding: 8px 12px; border-radius: 0 6px 6px 0; margin-bottom: 6px; font-size: 14px; line-height: 1.7; }
+  .note { background: #f5f5f5; border-left: 3px solid #9e9e9e; padding: 7px 11px; border-radius: 0 6px 6px 0; margin-bottom: 10px; font-size: 12px; color: #666; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 4px; }
+  th { background: #f8f9fa; padding: 9px 12px; text-align: left; font-weight: 700; color: #555; border-bottom: 2px solid #e0e0e0; font-size: 12px; }
+  td { padding: 9px 12px; border-bottom: 1px solid #f0f0f0; vertical-align: middle; }
+  tr:nth-child(even) td { background: #fcfcfd; }
+  tr:hover td { background: #fafafa; }
+  td a { color: #1a73e8; text-decoration: none; font-size: 11px; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; }
+  .badge-down { background: #fce4ec; color: #c62828; }
+  .badge-up { background: #e8f5e9; color: #2e7d32; }
+  .badge-new { background: #e3f2fd; color: #1565c0; }
+  .badge-keep { background: #eceff1; color: #546e7a; }
+  .sentiment-box { background: #f1f8e9; border-left: 4px solid #66bb6a; padding: 14px 16px; border-radius: 0 8px 8px 0; font-size: 14px; line-height: 1.75; }
+  .sentiment-tag { display: inline-block; padding: 3px 10px; background: #c8e6c9; color: #2e7d32; border-radius: 12px; font-size: 12px; font-weight: 700; margin-bottom: 8px; }
+  .footer { text-align: center; font-size: 12px; color: #aaa; padding: 20px; line-height: 1.8; }
+  .stat-row { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+  .stat-card { flex: 1; min-width: 120px; background: #f8f9fa; border-radius: 10px; padding: 12px 14px; text-align: center; }
+  .stat-card .val { font-size: 22px; font-weight: 800; color: #1a73e8; }
+  .stat-card .lbl { font-size: 11px; color: #888; margin-top: 3px; }
+  .stat-card .chg { font-size: 12px; color: #2e7d32; font-weight: 600; }
+  .up { color: #2e7d32; } .down { color: #c62828; }
+  @media (max-width: 600px) { .container { padding: 10px; } table { font-size: 12px; } td, th { padding: 6px 8px; } .stat-card .val { font-size: 18px; } }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>🇹🇭 泰国汽车市场情报日报</h1>
+  2027-01-03（曼谷时间）｜<strong>1/1 新税档（进口 CBU BEV 10%→35%）已生效第 <u>3</u> 天，首批官方价格表出齐</strong>：<strong>Tesla Model 3 全系上调、最高 <u>+940,000</u>（Standard RWD 1,149,000→1,669,000），Model Y 最高 <u>+900,000</u>；BYD ATTO 3 上调 60,000–90,000、Dolphin 最高 70,000（<u>泰国产也涨</u>）</strong>；<strong>GAC AION V/UT 各 +30,000、i60 +50,000、JAECOO 6T REEV +20,000，口径均为「Motor Expo 促销结束」而非税</strong>；<strong>Leapmotor 1/2 明确「2027 全年不涨价」、目标 <u>10,000</u> 辆、注册资本 100→<u>1,000</u> 百万铢、2027 年中起委托代工组装</strong>；<strong>⚠️ 我方：1/1–1/2 Autolife 价格文覆盖 Tesla/BYD/GAC/JAECOO，<u>未见 XPENG 官方调价公告</u>；但 checkraka 快照 X9 已显示 2,539,000–2,799,000（12 月为 2,399,000 起）——须先内部核验口径</strong><br>数据源：Autolife（1/1–1/2 正文级）/ Headlight（1/1）/ checkraka 快照（1/3）｜ 汇率：open.er-api.com 实时（1/3 00:0x UTC 快照）
+  <div class="rate-bar">
+    <div class="rate-item"><span class="rate-val">USD/CNY 6.6795</span> <span class="rate-trend" style="color:#ff9090;">▼ -0.04%</span></div>
+    <div class="rate-item"><span class="rate-val">USD/THB 34.0724</span> <span class="rate-trend">▲ +0.26%</span></div>
+    <div class="rate-item"><span class="rate-val">THB/CNY 0.196039</span> <span class="rate-trend" style="color:#ff9090;">▼ -0.30%</span></div>
+  </div>
+</div>
+<div class="container">
+
+<div class="section">
+  <div class="section-header market">🔎 今日要点（1/1–1/3 · 新税档生效第 3 天）</div>
+  <div class="section-body">
+    <ul>
+      <li><span class="text"><span class="badge badge-new">1/1 新增 · 税档当天的第一张价格表：Tesla 全系上移</span> <strong>Tesla Thailand 公告：1/1 起按新消费税结构（进口 CBU 最高 35%）调价 —— Model 3 Standard RWD 1,149,000 <u>+520,000</u> → <u>1,669,000</u>；Premium RWD 1,439,000 +650,000 → 2,089,000；Premium LR RWD 1,599,000 +720,000 → 2,319,000；Performance AWD 2,099,000 +940,000 → 3,039,000。Model Y：Premium RWD 1,719,000 +770,000 → 2,489,000；Premium LR RWD 1,849,000 +850,000 → 2,699,000；Model Y L Premium LR AWD 1,999,000 +900,000 → 2,899,000。</strong><strong>读法：这是 1/1 税档转嫁最完整、最无折扣的样本——涨幅 45%–47%，几乎等于税率差本身。它替我方把「进口纯电为什么必须涨」这件事用最贵的方式讲清楚了，也把 130 万以上纯电的天花板抬到了 250 万。</strong></span><a class="src" href="https://autolifethailand.tv/official-price-tesla-model-3-thailand-2027/" target="_blank">Autolife 1/1（Model 3 正文级）</a> <a class="src" href="https://autolifethailand.tv/official-price-tesla-model-y-suv-ev-thailand-2027/" target="_blank">Autolife 1/1（Model Y）</a></li>
+      <li><span class="text"><span class="badge badge-new">1/1 新增 · 本地生产也不再等于免疫：BYD 泰国产同样涨价</span> <strong>BYD ATTO 3（泰国产）：Premium 50.25 kWh 609,900 <u>+60,000</u> → 669,900；Extended 60.48 kWh 679,900 <u>+90,000</u> → 769,900。BYD Dolphin（泰国产）：<u>509,900–599,900</u>，最高上调 <u>70,000</u>。附带权益未减：整车 8 年/160,000 km、电池终身质保、5 年保养、1 年一类险、家充桩。</strong><strong>这条比 Tesla 更重要：<u>「本地组装 = 不受税档影响」这个说法被对手自己打破了</u>。我方在 2027 的价格辩论里不能再用「它是泰产所以便宜」当结论，也不能承诺「泰产就不会涨」；反过来说，我方若调价，客户的接受度已经被 BYD 提前训练过一轮。</strong></span><a class="src" href="https://autolifethailand.tv/official-price-byd-atto-3-jan-2027/" target="_blank">Autolife 1/1（ATTO 3 正文级）</a> <a class="src" href="https://autolifethailand.tv/official-price-byd-dolphin-jan-2027/" target="_blank">Autolife 1/1（Dolphin）</a></li>
+      <li><span class="text"><span class="badge badge-new">1/2 新增 · 涨幅只有 2–5 万的那一组：赚的是「促销结束」的钱</span> <strong>GAC AION V 500 Premium（泰国产）739,900 <u>+30,000</u> → <u>769,900</u>（1/1–1/31 生效）；AION UT <u>519,900–619,900</u>（+30,000）；AION i60（CBU 中国）<u>929,900</u>（+50,000）。JAECOO 6T REEV 2WD 879,900 <u>+20,000</u> → 899,900、4WD 979,900 +20,000 → 999,900。两家口径一致：<em>「Motor Expo 2026 促销结束」</em>，未提税。</strong><strong>关键区分：同一周内市场分裂成两种涨价——Tesla / BYD 说「税」（+5 万到 +94 万），GAC / JAECOO 说「促销结束」（+2 万到 +5 万）。后者实质上是用促销回收吸收了税差，把 2027 的涨幅压在个位数百分比——这是最值得警惕的定价姿势，因为它让客户觉得「涨价很温和」。</strong></span><a class="src" href="https://autolifethailand.tv/official-price-gac-aion-v-500-premium-jan-2027/" target="_blank">Autolife 1/2（AION V）</a> <a class="src" href="https://autolifethailand.tv/official-price-jaecoo-6t-reev-jan-2027/" target="_blank">Autolife 1/2（JAECOO 6T）</a></li>
+      <li><span class="text"><span class="badge badge-new">1/2 新增 · Leapmotor：全年不涨价 + 10,000 辆 + 增资到 10 亿铢</span> <strong>Leapmotor Thailand 总经理 Liam Liu：注册资本由 100 百万铢增至 <u>1,000</u> 百万铢（2026/10 登记）；规划 1,000–2,000 百万铢建厂、产能 30,000–50,000 辆/年，首期（2027 年中）先与在泰有厂的中系车企<em>委托代工</em>；明确「2027 全年不调涨售价」，目标 <u>10,000</u> 辆，年内至少 2 款新车。</strong><strong>对手把「不涨价」做成公开承诺，等于提前把我方「锁价」这张牌变成行业通用话术。1 月再讲「我们锁价」已经不再差异化——差异化只剩「已交付保有量 + 已注册法人 + 服务半径」。</strong></span><a class="src" href="https://autolifethailand.tv/exclusive-interview-business-plan-leapmotor-in-thailand-2027/" target="_blank">Autolife 1/2（专访正文级）</a></li>
+      <li><span class="text"><span class="badge badge-new">1/3 抓取 · ⚠️ 我方 X9 价格在 checkraka 快照上已经上移（未见官方公告）</span> <strong>checkraka.com/car/xpeng（1/3 抓取）：X9 三档 <u>2,539,000 / 2,599,000 / 2,799,000</u>（12 月报告记录为 2,399,000 起）；G6 三档 1,189,000 / 1,349,000 / 1,489,000（<u>起价未变</u>）；L03 899,000。</strong><strong>必须今天内部确认：X9 是「促销结束回到原价」还是「随税档调价」。若为后者，12/31 锁价话术立即失效，全渠道须同步撤回「锁价」承诺；若为前者，对外只讲「Motor Expo 价结束」，不谈税。1/1–1/2 Autolife 价格文覆盖 Tesla / BYD / GAC / JAECOO，<u>无 XPENG 条目</u>——在官方公告出来前，销售只能答「以公司公告为准」。</strong></span><a class="src" href="https://checkraka.com/car/xpeng" target="_blank">checkraka 1/3 快照</a></li>
+      <li><span class="text"><span class="badge badge-keep">1/1 沿用 · 政策面</span> <strong>2027/1/1 起进口 CBU BEV 消费税 10%→35%、REEV 15%→35%（内阁 11/3 决议）已生效；换新补贴（政府 40,000 + 厂商至少 40,000，限 2012 年及以前旧车 + 泰国产皮卡/PPV，150,000 名额 / 60 亿铢）预定 1/4 启动，电动摩托 17,000 铢/辆（400,000 辆 / 68 亿铢）。本期未复核公告签署状态。</strong><strong>税已落地，补贴还在路上——1/4 前后的头两天是客户最集中的「要不要现在下单」问句窗口。</strong></span><a class="src" href="https://autolifethailand.tv/official-price-tesla-model-3-thailand-2027/" target="_blank">Autolife 1/1（新税档生效）</a></li>
+      <li><span class="text"><span class="badge badge-keep">12/23 沿用 · 批发口径（12 月数据 1 月中才出）</span> <strong>FTI 11 月批发 <u>59,763</u> 辆（+17.08% YoY）、BEV <u>17,794</u> 辆（<u>29.77%</u>、+68.38%）；1–11 月累计注册 <u>659,237</u> 辆、BEV 累计 <u>201,624</u> 辆（30.58%）。12 月批发与注册均未发布。</strong><strong>本期无新销量数——1 月中旬「12 月注册 + 1 月新价」同时出来，才是价格与销量的正面碰撞点。</strong></span><a class="src" href="https://autolifethailand.tv/sale-report-nov-2026/" target="_blank">Autolife 12/23（FTI）</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header market">📊 一、行情监测</div>
+  <div class="section-body">
+    <div class="stat-row">
+      <div class="stat-card"><div class="val">1,669,000</div><div class="lbl">Tesla Model 3 标准版 2027 起价（THB）</div><div class="chg">+520,000 · 1/1 生效</div></div>
+      <div class="stat-card"><div class="val">90,000</div><div class="lbl">BYD ATTO 3 Extended 涨幅（THB）</div><div class="chg">泰国产 · 679,900→769,900</div></div>
+      <div class="stat-card"><div class="val">10,000</div><div class="lbl">Leapmotor 2027 销量目标（辆）</div><div class="chg">承诺全年不涨价</div></div>
+      <div class="stat-card"><div class="val">80,000</div><div class="lbl">换新补贴合计（THB）</div><div class="chg">政府 40,000 + 厂商 ≥40,000</div></div>
+    </div>
+
+    <div class="subsection">
+      <h3>市场动态</h3>
+      <ul>
+        <li><span class="text"><span class="badge badge-new">1/1 新增 · 新税档的价格表第一天：Tesla 涨幅 45%–47%</span> <strong>Tesla Model 3 Standard RWD 1,149,000 <u>+520,000</u> → <u>1,669,000</u>；Premium RWD 1,439,000 → 2,089,000（+650,000）；Premium LR RWD 1,599,000 → 2,319,000（+720,000）；Performance AWD 2,099,000 → 3,039,000（+940,000）。Model Y Premium RWD 1,719,000 → 2,489,000（+770,000）；Premium LR RWD 1,849,000 → 2,699,000（+850,000）；Model Y L Premium LR AWD 1,999,000 → 2,899,000（+900,000）。</strong><strong>涨幅对应税率差（10%→35%）几乎一比一，说明进口纯电在泰国没有任何税差吸收空间。这条对我方的用处是「第三方替我方讲涨价」——不必自己喊，媒体已经在替进口纯电定价。</strong></span><a class="src" href="https://autolifethailand.tv/official-price-tesla-model-3-thailand-2027/" target="_blank">Autolife 1/1（正文级）</a></li>
+        <li><span class="text"><span class="badge badge-new">1/1 新增 · BYD 泰国产同步上调</span> <strong>ATTO 3 Premium 609,900 <u>+60,000</u> → 669,900、Extended 679,900 <u>+90,000</u> → 769,900（泰国产）；Dolphin <u>509,900–599,900</u>，最高上调 <u>70,000</u>；整车 8 年质保 + 电池终身质保 + 5 年保养 + 1 年一类险 + 家充桩维持。</strong><strong>泰产也在涨，意味着 2027 价格带整体上抬是「市场行为」而非「进口税行为」。我方谈价时把对话从「税」挪到「配置 / 形态 / 使用成本」的窗口被打开了。</strong></span><a class="src" href="https://autolifethailand.tv/official-price-byd-atto-3-jan-2027/" target="_blank">Autolife 1/1（正文级）</a></li>
+        <li><span class="text"><span class="badge badge-new">1/2 新增 · GAC AION 三款与 JAECOO 6T 以「促销结束」回调</span> <strong>AION V 500 Premium 739,900 <u>+30,000</u> → <u>769,900</u>（泰产）；AION UT <u>519,900–619,900</u>（+30,000）；AION i60（CBU）<u>929,900</u>（+50,000）；JAECOO 6T REEV 2WD/4WD <u>899,900–999,900</u>（+20,000）。生效期 1/1–1/31，口径为 Motor Expo 促销结束。</strong><strong>这一组把税差吸收在 2–5 万内，等于对外宣布「2027 我可以不涨太多」——是对手在低价带最省钱的防守。我方 90 万带的对手（L03 899,000 的正上方 JAECOO 6T REEV 899,900）已经与 L03 贴到 900 铢差价以内，值得盯。</strong></span><a class="src" href="https://autolifethailand.tv/official-price-gac-aion-v-500-premium-jan-2027/" target="_blank">Autolife 1/2（AION V）</a> <a class="src" href="https://autolifethailand.tv/official-price-jaecoo-6t-reev-jan-2027/" target="_blank">Autolife 1/2（JAECOO 6T）</a></li>
+        <li><span class="text"><span class="badge badge-new">1/2 新增 · 第一位公开承诺「全年不涨价」的品牌</span> <strong>Leapmotor Thailand：注册资本 100 → <u>1,000</u> 百万铢（2026/10 登记）；计划投资 1,000–2,000 百万铢、产能 30,000–50,000 辆/年；2027 年中先委托在泰有厂的中系车企代工装配，后续再建自有厂；「2027 全年不调涨售价」，销量目标 <u>10,000</u> 辆，年内至少 2 款新车。</strong><strong>「不涨价」从促销话术升级为年度承诺，说明低价带对手打算用价格稳定换取份额；我方若跟进承诺，等于放弃 2027 的调价空间——不能跟，只能讲「已交付 + 服务半径」。</strong></span><a class="src" href="https://autolifethailand.tv/exclusive-interview-business-plan-leapmotor-in-thailand-2027/" target="_blank">Autolife 1/2（正文级·专访）</a></li>
+        <li><span class="text"><span class="badge badge-new">1/1 新增 · Tesla 两款 2027 价格已在 Headlight 开出文档</span> <strong>Headlight 1/1 同步出「ราคาอย่างเป็นทางการ Tesla Model 3 (2027)：1,669,000–3,039,000」与「Tesla Model Y L Premium (2027)：2,899,000」两篇官方价文；同日 Tesla Cybercab 开始向私人客户交付（媒体口径）。</strong><strong>两家泰媒同日确认同一组价格，说明这是厂商正式发文而非媒体推测——引用安全性高，可直接对客户出示。</strong></span><a class="src" href="https://www.headlightmag.com/official-tesla-model-3-2027/" target="_blank">Headlight 1/1（Model 3）</a> <a class="src" href="https://www.headlightmag.com/official-price-tesla-model-y-l-2027/" target="_blank">Headlight 1/1（Model Y L）</a></li>
+        <li><span class="text"><span class="badge badge-keep">12/23 沿用 · 销量口径（12 月数据未出）</span> <strong>FTI 11 月批发 <u>59,763</u> 辆（+17.08% YoY），BEV <u>17,794</u> 辆（<u>29.77%</u>、+68.38%）、HEV 14,545、PHEV 2,424、REEV 45、ICE 乘用 7,378（-29.73%）；注册口径 11 月 52,850 辆、BEV 17,807 辆（33.69%）；1–11 月累计 <u>659,237</u> 辆、BEV 累计 <u>201,624</u> 辆（30.58%）。</strong><strong>两套口径不可混用；本期无 12 月数据，12 月批发与注册预计 1 月中旬发布。</strong></span><a class="src" href="https://autolifethailand.tv/sale-report-nov-2026/" target="_blank">Autolife 12/23（FTI）</a> <a class="src" href="https://www.car250.com/new-11-2026-11-1.html" target="_blank">CAR250 12/9（注册）</a></li>
+      </ul>
+    </div>
+
+    <div class="subsection">
+      <h3>政策动向</h3>
+      <ul>
+        <li><span class="text"><span class="badge badge-new">1/1 生效 · 进口 CBU 税档落地，官方价格表已按 35% 开出</span> <strong>2027/1/1 起整车进口 BEV 消费税 10%→35%、REEV 15%→35%（内阁 11/3 决议）；Tesla 官方公告直接引用「结构调整、最高 35%，1/1 生效」作为调价依据。</strong><strong>政策已从文件变成价格表——这是我方 1 月最硬的一句第三方事实：涨价不是厂商选择，是税。但注意：我方不得据此替自家价格做承诺。</strong></span><a class="src" href="https://autolifethailand.tv/official-price-tesla-model-3-thailand-2027/" target="_blank">Autolife 1/1（税档引用）</a></li>
+        <li><span class="text"><span class="badge badge-keep">预定 1/4 · 换新补贴（本期未复核签署状态）</span> <strong>换新补贴：政府 40,000 + 厂商至少 40,000（合计 <u>80,000</u>），限 2012 年及以前注册旧车 + 泰国产皮卡/PPV，150,000 名额 / 60 亿铢；电动摩托 17,000 铢/辆（400,000 辆 / 68 亿铢），预定 1/4 启动。</strong><strong>「8 万」这个数字本周会被反复引用，但适用对象是旧车 + 泰产皮卡/PPV，与我方纯电产品线无关——销售不要用补贴做话术。</strong></span><a class="src" href="https://autolifethailand.tv/progress-trade-in-program-from-goverment-to-buy-pickup-dec-2026/" target="_blank">Autolife 12/22（补贴口径）</a></li>
+        <li><span class="text"><span class="badge badge-keep">12/27 沿用 · 本地件 55%</span> <strong>总理 12/27 公布 8 个月政绩：泰国 100% 纯电的 Local Content 由 <u>10%</u> 升至 <u>55%</u>；B20 用量 5→12 百万升/日；电动摩托补贴 17,000 铢/辆继续。</strong><strong>本地件 55% 是本地组装厂拿到的分数，进口 CBU 在这一栏为 0。2027 每次价格对比都要预备「进口车买到什么」的一页作答。</strong></span><a class="src" href="https://autolifethailand.tv/thai-government-review-performance-8-month-economic-and-automotive-industry/" target="_blank">Autolife 12/27（正文级）</a></li>
+      </ul>
+    </div>
+
+    <div class="subsection">
+      <h3>汇率监测</h3>
+      <div class="highlight"><strong>USD/CNY <u>6.6795</u> <span style="color:#ff9090;">▼ -0.04%</span>｜USD/THB <u>34.0724</u> <span class="up">▲ +0.26%</span>｜THB/CNY <u>0.196039</u> <span style="color:#ff9090;">▼ -0.30%</span></strong><br><br>
+      <strong>open.er-api.com 1/3 快照：USD/CNY 6.6795｜USD/THB 34.0724｜THB/CNY 0.196039（USD/CNY ÷ USD/THB 交叉计算）。对比 12/30 快照（6.682196 / 33.985410 / 0.196620）：人民币对美元微升 0.04%（分子跌 → 红），泰铢对美元走弱 0.26%（分子涨 → 绿），THB/CNY 因泰铢贬值回落 0.30%（分子跌 → 红）。</strong><br><br>
+      <strong>对价格结构影响有限：泰铢三天贬值 0.26%，远小于税档 25 个百分点。对外口径不变：不用汇率做促销理由。</strong></div>
+      <ul>
+        <li><span class="text"><strong>口径说明：</strong>汇率为 open.er-api.com 2027-01-03 实时快照，对比基准为 12/30 快照（上一期报告日）。THB/CNY = USD/CNY ÷ USD/THB 交叉计算，非独立报价；颜色规则为涨跌只跟分子（第一个币种）挂钩，分子涨为绿色、分子跌为红色。</span><a class="src" href="https://open.er-api.com/v6/latest/USD" target="_blank">open.er-api.com</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header competitor">🎯 二、敌情监测</div>
+  <div class="section-body">
+    <div class="subsection">
+      <h3>主要竞品价格表（2027 年 1 月价）</h3>
+      <div class="note">价格为官方指导价 / 当月在售价（泰铢）；<strong>「营销政策」列仅写能取证的当期内容</strong>。<strong>1/3 更新：新增 1/1–1/2 全部调价条目（Tesla Model 3 / Model Y、BYD ATTO 3 / Dolphin、GAC AION V / UT / i60、JAECOO 6T REEV、Leapmotor 全年不涨价承诺）；我方 XPENG 四款以 checkraka 1/3 快照列出并标注待核验；其余沿用 12 月已核验值（本期未逐条重抓）。</strong></div>
+      <table>
+        <tr><th>品牌 / 车型</th><th>售价（THB）</th><th>动力</th><th>营销政策（1月）</th><th>来源</th></tr>
+        <tr><td>Tesla Model 3（2027）</td><td>1,149,000 → <strong>1,669,000–3,039,000</strong></td><td>BEV（CBU 中国）</td><td><span class="badge badge-up">官方上调 520,000–940,000</span> 引用 1/1 新税档（最高 35%）；Standard RWD 1,669,000 / Premium RWD 2,089,000 / Premium LR 2,319,000 / Performance 3,039,000</td><td><a href="https://autolifethailand.tv/official-price-tesla-model-3-thailand-2027/" target="_blank">Autolife 1/1</a></td></tr>
+        <tr><td>Tesla Model Y / Model Y L（2027）</td><td>2,489,000–2,899,000</td><td>BEV（CBU 中国）</td><td><span class="badge badge-up">官方上调最高 900,000</span> Premium RWD 1,719,000→2,489,000；Premium LR RWD→2,699,000；Model Y L Premium LR AWD 1,999,000→2,899,000</td><td><a href="https://autolifethailand.tv/official-price-tesla-model-y-suv-ev-thailand-2027/" target="_blank">Autolife 1/1</a></td></tr>
+        <tr><td>BYD ATTO 3（泰国产）</td><td>609,900–679,900 → <strong>669,900–769,900</strong></td><td>BEV</td><td><span class="badge badge-up">上调 60,000 / 90,000</span> 泰产也涨；整车 8 年 + 电池终身质保 + 5 年保养 + 1 年一类险 + 家充桩保留</td><td><a href="https://autolifethailand.tv/official-price-byd-atto-3-jan-2027/" target="_blank">Autolife 1/1</a></td></tr>
+        <tr><td>BYD Dolphin（泰国产）</td><td><strong>509,900–599,900</strong></td><td>BEV</td><td><span class="badge badge-up">最高上调 70,000</span> 泰产；50 万带回不到 51 万</td><td><a href="https://autolifethailand.tv/official-price-byd-dolphin-jan-2027/" target="_blank">Autolife 1/1</a></td></tr>
+        <tr><td>GAC AION V 500 Premium（泰产）</td><td>739,900 → <strong>769,900</strong></td><td>BEV</td><td><span class="badge badge-up">+30,000</span> 口径为 Motor Expo 促销结束（1/1–1/31）；整车 8 年 / 电池电机终身质保</td><td><a href="https://autolifethailand.tv/official-price-gac-aion-v-500-premium-jan-2027/" target="_blank">Autolife 1/2</a></td></tr>
+        <tr><td>GAC AION UT</td><td><strong>519,900–619,900</strong></td><td>BEV</td><td><span class="badge badge-up">+30,000</span> 促销结束（1/1–1/31）</td><td><a href="https://autolifethailand.tv/official-price-gac-aion-ut-ev-suv-thailand-jan-2027/" target="_blank">Autolife 1/2</a></td></tr>
+        <tr><td>GAC AION i60（CBU 中国）</td><td><strong>929,900</strong></td><td>BEV</td><td><span class="badge badge-up">+50,000</span> 进口 CBU；落在 90 万带，与 L03 / JAECOO 6T 同区</td><td><a href="https://autolifethailand.tv/official-price-gac-aion-i60-jan-2027/" target="_blank">Autolife 1/2</a></td></tr>
+        <tr><td>JAECOO 6T REEV 2WD / 4WD</td><td>879,900–979,900 → <strong>899,900–999,900</strong></td><td>REEV（CBU 中国）</td><td><span class="badge badge-up">+20,000</span> 促销结束；与 L03（899,000）差价仅 900 铢</td><td><a href="https://autolifethailand.tv/official-price-jaecoo-6t-reev-jan-2027/" target="_blank">Autolife 1/2</a></td></tr>
+        <tr><td>Leapmotor（品牌）</td><td>—</td><td>BEV</td><td><span class="badge badge-new">承诺 2027 全年不涨价</span> 目标 10,000 辆；注册资本 100→1,000 百万铢；2027 年中起委托代工组装</td><td><a href="https://autolifethailand.tv/exclusive-interview-business-plan-leapmotor-in-thailand-2027/" target="_blank">Autolife 1/2</a></td></tr>
+        <tr><td><strong>XPENG X9</strong></td><td><strong>2,539,000–2,799,000</strong>（checkraka 快照）</td><td>BEV</td><td><span class="badge badge-down">⚠️ 未见官方公告</span> 12 月记录 2,399,000 起；快照已上移 3 档 —— 须内部确认「促销结束」还是「随税调价」</td><td><a href="https://checkraka.com/car/xpeng" target="_blank">checkraka 1/3</a></td></tr>
+        <tr><td><strong>XPENG G6</strong></td><td><strong>1,189,000–1,489,000</strong></td><td>BEV</td><td>checkraka 1/3 快照三档，<u>起价 1,189,000 未变</u></td><td><a href="https://checkraka.com/car/xpeng" target="_blank">checkraka 1/3</a></td></tr>
+        <tr><td><strong>XPENG L03</strong></td><td><strong>899,000</strong></td><td>BEV</td><td>checkraka 1/3 快照，价格未变</td><td><a href="https://checkraka.com/car/xpeng" target="_blank">checkraka 1/3</a></td></tr>
+        <tr><td><strong>XPENG L05 Long Range Plus</strong></td><td><strong>1,199,000</strong></td><td>BEV</td><td>12/1 官方价；249 马力 / 71.1 kWh / 550 km NEDC；12/9 被 mgronline 拿来对 S07 Iconic</td><td><a href="https://autolifethailand.tv/official-price-xpeng-l05-long-range-plus-ev-suv-thailand/" target="_blank">Autolife 12/1</a></td></tr>
+        <tr><td>VOYAH DREAM（7 座 MPV）</td><td><strong>2,590,000–2,990,000</strong></td><td>BEV</td><td>首批交付 100 辆 / 累计预订 509 辆 / 2027 扩网 9 处（沿用 12/29）；东风 + AAS 月底签在泰组装基地</td><td><a href="https://autolifethailand.tv/official-price-voyah-dream-mpv-ev-2026/" target="_blank">Autolife（官方价）</a></td></tr>
+        <tr><td>Honda HR-V e:HEV HRC TrailSport</td><td><strong>1,127,000</strong></td><td>HEV</td><td>与 G6（1,189,000）仅差 6.2 万，对 G6 最直接的贴脸定价</td><td><a href="https://www.car250.com/honda-hr-v-ehev-hrc-trailsport.html" target="_blank">CAR250</a></td></tr>
+        <tr><td>TOYOTA INNOVA ZENIX 2026 HEV</td><td><strong>1,379,000–1,489,000</strong></td><td>HEV</td><td>7 座，卡在 130–150 万带，正下方是 G6 与 L05</td><td><a href="https://www.car250.com/toyota-innova-zenix-2026.html" target="_blank">CAR250 12/11</a></td></tr>
+        <tr><td>GWM ORA 5 Plus EV / HEV Hi-2</td><td><strong>759,000–819,000</strong></td><td>BEV / HEV</td><td>纯电与混动同价带开卖，压在 L03（899,000）下方</td><td><a href="https://www.car250.com/motor-expo-2026-6.html" target="_blank">CAR250 12/8</a></td></tr>
+        <tr><td>MG URBAN（全系）</td><td><strong>499,900–709,900</strong></td><td>BEV</td><td>12/11 正式开卖，泰产已到店；Standard 499,900 为优惠后价</td><td><a href="https://www.car250.com/new-mg-urban-2026-12.html" target="_blank">CAR250 12/11</a></td></tr>
+        <tr><td>ZEEKR X（MY2026）</td><td><strong>899,000–1,069,000</strong></td><td>BEV</td><td>官方降价 300,000 后的价格锚；品牌泰国累计交付 10,000 辆</td><td><a href="https://www.car250.com/zeekr-x-2026-th-450.html" target="_blank">CAR250</a></td></tr>
+      </table>
+    </div>
+
+    <div class="subsection">
+      <h3>竞争动态</h3>
+      <ul>
+        <li><span class="text"><span class="badge badge-new">1/1 新增 · Tesla 把「税差转嫁」做成公开案例</span> <strong>Tesla Thailand 以新消费税结构（CBU 最高 35%）为由，1/1 起全系上调：Model 3 四档 +520,000 到 +940,000、Model Y 三档 +770,000 到 +900,000，涨幅 45%–47%。</strong><strong>含义：进口纯电涨价有官方背书，且媒体已把它当行业新闻处理。但反过来，Tesla 涨价 52 万后 1,669,000 的 Standard RWD 已落入我方 L05 / G6（1,199,000 / 1,189,000）的 1.4 倍价位——90–120 万带的比较对象从「Tesla 更贵」变成「贵 40%」，这是 1 月最好用的第三方数字。</strong></span><a class="src" href="https://autolifethailand.tv/official-price-tesla-model-3-thailand-2027/" target="_blank">Autolife 1/1（正文级）</a></li>
+        <li><span class="text"><span class="badge badge-new">1/1 新增 · BYD 泰国产也涨，本地化叙事被自己削弱</span> <strong>ATTO 3（泰国产）+60,000/+90,000、Dolphin（泰国产）最高 +70,000，权益维持（8 年质保 / 电池终身 / 5 年保养 / 家充桩）。</strong><strong>对我方是双刃：① 好消息——「泰产 = 便宜」这条对手话术失效，客户会重新用配置比价；② 坏消息——若我方随后调价，客户已有接受度，不会再有「你们怎么也涨」的舆论冲击。价格沟通的窗口期就是这几天。</strong></span><a class="src" href="https://autolifethailand.tv/official-price-byd-atto-3-jan-2027/" target="_blank">Autolife 1/1（正文级）</a></li>
+        <li><span class="text"><span class="badge badge-new">1/2 新增 · 低价带对手选择「自己吸收」</span> <strong>GAC AION V +30,000、UT +30,000、i60 +50,000、JAECOO 6T REEV +20,000，统一口径为 Motor Expo 促销结束，生效 1/1–1/31。</strong><strong>算法：以 20–30 万的税差，他们只回收 2–5 万，等于把税差的大头吃进毛利。结论——2027 年 50–100 万带的对手不会靠价格退让，他们的成本能力已经被这轮调价验证。我方在 90 万带（L03 899,000）不能用「他们扛不住要涨价」做话术。</strong></span><a class="src" href="https://autolifethailand.tv/official-price-gac-aion-v-500-premium-jan-2027/" target="_blank">Autolife 1/2（正文级）</a></li>
+        <li><span class="text"><span class="badge badge-new">1/2 新增 · Leapmotor：不涨价 + 代工组装 + 10,000 辆</span> <strong>注册资本 100→1,000 百万铢；2027 年中起委托在泰有厂的中系车企代工，后续自建 1,000–2,000 百万铢工厂（30,000–50,000 辆/年）；全年不涨价、目标 10,000 辆、至少 2 款新车。</strong><strong>「不涨价」被做成年度承诺，「代工组装」比「等自家工厂」快了一年——这是低价带对手 2027 的完整剧本。我方在泰生产的问句会被问得更多，答案只能是公司公告。</strong></span><a class="src" href="https://autolifethailand.tv/exclusive-interview-business-plan-leapmotor-in-thailand-2027/" target="_blank">Autolife 1/2（正文级·专访）</a></li>
+        <li><span class="text"><span class="badge badge-new">1/1 新增 · 产品线仍在推进（世界新闻侧）</span> <strong>Headlight 1/1：Mitsubishi 未排除 Pajero PHEV；Tesla Cybercab 开始向私人客户交付（不可自驾、有服务费、可出租）；中国 2027 新能源购车补贴最高 13,000 元人民币（无需以旧换新）；美国《Connected Vehicle Security Act of 2026》由 Trump 签署，对中国联网汽车进口/生产/销售设限至 2042 年。</strong><strong>对我方而言「美国设限至 2042」是长期叙事（东盟基地价值上升），但受益者是有产能的玩家；我方在泰仍只有渠道，这一点必须承认。</strong></span><a class="src" href="https://www.headlightmag.com/news-trump-approved-connected-vehicle-security-act-of-2026/" target="_blank">Headlight 12/31（美国法案）</a> <a class="src" href="https://www.headlightmag.com/news-2027-subidy-policy-for-chinese-nev-buyers/" target="_blank">Headlight 12/31（中国补贴）</a></li>
+        <li><span class="text"><span class="badge badge-new">1/1 新增 · Tesla 交付形态变化（Cybercab）</span> <strong>Tesla Cybercab 开始交付个人客户：官方口径为「不能自己开、有服务费、可出租」。</strong><strong>与泰国无直接关系，但会被拿来当「自动驾驶比价」的素材；我方在有桩且已验证的 5C / XNGP 口径上，只讲已落地功能，不接「机器人出租车」类话题。</strong></span><a class="src" href="https://www.headlightmag.com/news-tesla-cybercab-delivered-to-privtae-customer/" target="_blank">Headlight 1/1</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header brand">🔍 三、我情监测（小鹏汽车 · 社媒口碑）</div>
+  <div class="section-body">
+
+    <div class="subsection">
+      <h3>今日我情主线（1/3 · 新税档生效第 3 天）</h3>
+      <div class="highlight"><strong>今天最该处理的一件事不是舆论，是口径：<u>checkraka 1/3 快照显示 X9 三档 2,539,000 / 2,599,000 / 2,799,000，而 12 月报告里 X9 是 2,399,000 起</u>；G6 起价 1,189,000、L03 899,000 未变。同期 Autolife 1/1–1/2 的官方调价文覆盖 Tesla / BYD / GAC / JAECOO 四家，<u>没有 XPENG 条目</u>。</strong><br><br>
+      <strong>所以在官方公告出来之前，销售端只有一句安全答法：「价格以公司公告为准，我不替公司报价」。若最终为「Motor Expo 促销结束」，对外只讲「促销结束」，绝不能说「因为 35% 税」——因为同一周 BYD 泰产也在涨，把涨价归因于税会被一句「BYD 泰产也涨」反问回来。若最终确认为随税调价，则 12/31 锁价话术须全渠道撤回，并把对比口径切到「Tesla 涨 52–94 万 vs 我们的调整幅度」。</strong><br><br>
+      <strong>1/3–1/7 可执行：① 内部先确认 X9 / G6 / L03 / L05 的 1 月官方价与生效期（今天）；② 对客沟通统一为「以公告为准」，删除所有「锁价」承诺物料；③ 把 Tesla 涨 520,000–940,000、BYD 泰产涨 60,000–90,000 两条第三方事实做成一张不含我方价格的对比图，等公告出来再决定是否投放。</strong></div>
+      <div class="highlight" style="background:#f7f7f7;border-left-color:#bdbdbd;"><strong>12/30 主线（保留对照）：东风 + AAS 12/28 拜访工业部长、月底签在泰组装基地（Autolife 12/29 正文级）；VOYAH DREAM 首批交付 <u>100</u> 辆、累计预订 <u>509</u> 辆、2027 年扩网 <u>9</u> 处（Thaipost 12/29 标题级），与我方 X9（1–11 月 2,374 辆）同带。当时的结论——「对手在做本地产能 + 本土集团代理 + 部长级背书，我方只有已交付保有量、服务半径、锁价确定性」——其中<u>「锁价确定性」这一张在 1/3 已经不能再用</u>。</strong></div>
+      <div class="note">以下社媒条目：本期因限时未重抓 Pantip / FB / YouTube 正文（curl 反爬），沿用 12/30 已核验内容并标注日期；1/3 的增量判断来自 1/1–1/2 官方价格表。</div>
+    </div>
+
+    <div class="subsection">
+      <h3>销量与渠道</h3>
+      <ul>
+        <li><span class="text"><span class="badge badge-keep">12/12 沿用 · 全年坐标</span> <strong>1–11 月累计：XPENG <u>6,079</u> 辆、品牌第 21；G6 3,414 辆、X9 2,374 辆；参照 ZEEKR 6,367（第 20，仅高 288 辆）、SUZUKI 4,378、WULING 3,091、HYUNDAI 2,275、NETA 309。</strong><strong>12 月数据 1 月中旬发布。1 月的「订单 vs 注册」对照（车展 2,293 张）风险实质存在，提前公布清关完成日仍是唯一的预防针。</strong></span><a class="src" href="https://www.car250.com/new-11-2026-11-1.html" target="_blank">CAR250 12/9（全品牌累计）</a></li>
+        <li><span class="text"><span class="badge badge-keep">12/10 沿用 · 订单与交付</span> <strong>Motor Expo 13 天收口 2,293 张订单（第 15），对照 11 月注册 636 辆（L03 291 + G6 196 + X9 149）。</strong><strong>订单端是注册端的 3.6 倍月量，瓶颈在清关与上牌。1 月中旬「12 月注册」出来时，媒体会自动做对照。</strong></span><a class="src" href="https://www.car250.com/new-11-2026-2.html" target="_blank">CAR250 12/3</a></li>
+        <li><span class="text"><span class="badge badge-keep">12/4 沿用 · 目标与法人</span> <strong>官方 2026 年目标 = 2025 年的 3 倍；11/16 已完成「XPENG Motor (Thailand)」法人注册（经营范围含充电站投资运营）。应对「会不会撤出泰国」的三张牌：泰国法人已注册、清迈累计交付 500 辆、全球 Q3 交付 118,390 辆。</strong><strong>这三张牌在 1/3 仍是唯一还能用的防守素材。</strong></span><a class="src" href="https://autolifethailand.tv/xpeng-register-new-company-in-thailand/" target="_blank">Autolife（在泰法人）</a></li>
+      </ul>
+    </div>
+
+    <div class="subsection">
+      <h3>Pantip（泰国最大论坛）</h3>
+      <ul>
+        <li><span class="text"><span class="badge badge-new">1/3 预判 · 涨价帖会成为本周主帖</span> <strong>1/1 起 Tesla / BYD / GAC / JAECOO 价格表齐发，论坛本周必然出现三类问法：①「Tesla 涨了 52 万，还有人买吗」；②「BYD 泰产也涨，那本地化到底便宜了谁」；③「1/1 前下单、1 月才上牌算哪个价」。</strong><strong>统一答法：① 涨价是税档（10%→35%）直接转嫁，Tesla 公告已写明；② 我方不评价他家定价，只讲我方公告价；③ 以合同与清关完成日为准，需书面口径，销售不要自行判断。</strong></span><a class="src" href="https://pantip.com/search?q=%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%A3%E0%B8%96%E0%B9%84%E0%B8%9F%E0%B8%9F%E0%B9%89%E0%B8%B2" target="_blank">Pantip 检索</a></li>
+        <li><span class="text"><span class="badge badge-keep">12/29 沿用 · 建厂问句</span> <strong>VOYAH DREAM 交付 100 辆 + 东风谈建厂 → 「中国品牌都来建厂了，你们什么时候建」会在 1 月升高；NETA 车主维权进展会被拿来问「厂家跑了怎么办」。</strong><strong>两条统一答法：① 建厂是公司决策，以官方公告为准；② 只讲两张可查事实（2026/11/16 泰法人已注册、清迈累计交付 500 辆），不评价其他品牌存续。</strong></span><a class="src" href="https://pantip.com/search?q=%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%A2" target="_blank">Pantip</a></li>
+        <li><span class="text"><span class="badge badge-keep">12/17 沿用 · 五星对比</span> <strong>Euro NCAP 五星的 JAECOO 5 EV、NEVO Q05 与 LEPAS L6 被用来问「为什么 L03 要 899,000」；「政府只帮皮卡和摩托、不帮电动车」的叙事仍在。</strong><strong>反制仍是「五星是入场资格、不是差异化」，但前提是我方能出示自己的星级与分数——目前这一格仍空。</strong></span><a class="src" href="https://www.car250.com/jaecoo-5-ev-euro-ncap-5.html" target="_blank">CAR250 12/9</a></li>
+      </ul>
+    </div>
+
+    <div class="subsection">
+      <h3>Facebook 汽车社群</h3>
+      <ul>
+        <li><span class="text"><span class="badge badge-new">1/3 预判 · 「泰产也涨」会压过「税」</span> <strong>BYD ATTO 3 / Dolphin 为泰国产却同步上调 60,000–90,000，这条比 Tesla 的 52 万更容易在社群传播，因为它是「预期被打破」：本地化不再等于低价。</strong><strong>发言底线：可以转 Tesla 或 BYD 的官方涨价信息，但不做「他们涨了我们没涨」的暗示——我方的 1 月价格尚未公告，任何对比都可能在一周内被打脸。</strong></span><a class="src" href="https://autolifethailand.tv/official-price-byd-atto-3-jan-2027/" target="_blank">Autolife 1/1</a></li>
+        <li><span class="text"><span class="badge badge-keep">12/10 沿用 · 月供比较</span> <strong>价格争议焦点在「G9L 值不值得这个价」，参照系是 ZEEKR 7X / DEEPAL S07；DENZA D9 上线分期月供表后，评论区改比「月供差多少」。</strong><strong>我方仍无公开月供口径，这是明显的比较劣势。1 月涨价潮后，月供问句只会更多。</strong></span><a class="src" href="https://pantip.com/search?q=XPENG" target="_blank">社群检索</a></li>
+        <li><span class="text"><span class="badge badge-keep">12/9 沿用 · 提车与配件</span> <strong>提车帖以展厅交付照为主，反馈集中在配件等待时间；「进口品牌会不会撤」的讨论仍在边缘。</strong><strong>可用的三张牌不变（法人注册、清迈 500 辆、全球 Q3 118,390 辆）。</strong></span><a class="src" href="https://autolifethailand.tv/forthing-revise-plan-invest-factory-in-thailand/" target="_blank">Autolife 12/17（FORTHING）</a></li>
+      </ul>
+    </div>
+
+    <div class="subsection">
+      <h3>YouTube 泰国汽车媒体评测</h3>
+      <ul>
+        <li><span class="text"><span class="badge badge-keep">12/23 沿用 · 内容缺口</span> <strong>未见新的 XPENG 头部评测进入流量池；年末盘点类内容集中在 ZEEKR 009 GRAND、GWM WEY V9X、LEPAS L6 五星等，我方仍是缺席项。</strong><strong>1 月可做的低竞争内容：「2027 进口纯电涨价时间线」60 秒短视频（Tesla +520,000~+940,000、BYD 泰产 +60,000~+90,000、税档 10%→35%），用事实不促销；这条现在是媒体自己也在做的题，跟进成本最低。</strong></span><a class="src" href="https://www.youtube.com/results?search_query=XPENG+L05+%E0%B8%A3%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%A7" target="_blank">YouTube 检索</a></li>
+        <li><span class="text"><span class="badge badge-keep">12/10 沿用 · 评测口碑</span> <strong>G9L 评测从「规格介绍」转向「本地可用性验证」（540 kW 实测）；G6 / X9 头部评测维持在数十万量级（Autolife Thailand、Spin9）；本期未逐条重抓播放量，不写具体数字。</strong><strong>好评点：底盘质感、续航达成率、充电速度（能跑满的桩上）；批评点：充电网络覆盖、配件等待、泰语 UI 与语音指令。</strong></span><a class="src" href="https://www.youtube.com/results?search_query=XPENG+X9+%E0%B8%A3%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%A7" target="_blank">YouTube</a></li>
+      </ul>
+    </div>
+
+    <div class="subsection">
+      <h3>Instagram 用户动态</h3>
+      <ul>
+        <li><span class="text"><span class="badge badge-keep">沿用</span> <strong>标签量级需登录无法外部核验，不写死数字；可见帖文以展厅交付照与车主自拍为主，UGC 长尾薄于 ZEEKR（保有量 10,000 辆）阶段。</strong><strong>1 月可操作项：价格公告出来前不投放价格类内容；可发交付现场与车主权益类（质保 / 救援 / 充电）内容，避开与 Tesla 涨价的直接对比。</strong></span><a class="src" href="https://www.instagram.com/explore/tags/xpengthailand/" target="_blank">IG</a></li>
+      </ul>
+    </div>
+
+    <div class="subsection">
+      <h3>整体舆情评估</h3>
+      <div class="sentiment-box">
+        <span class="sentiment-tag">🟡 中性（价格锚重设期：我方 1 月价格尚未确认，锁价牌已失效）</span><br>
+        1/3 的变化全部来自价格：Tesla Model 3 全系 +520,000~+940,000、Model Y +770,000~+900,000（官方口径：1/1 新税档 35%）；BYD ATTO 3（泰产）+60,000/+90,000、Dolphin 最高 +70,000；GAC AION V/UT +30,000、i60 +50,000、JAECOO 6T REEV +20,000（口径为促销结束）。市场一周内分裂成「税转嫁」与「促销回收」两种涨价，而 <strong>Leapmotor 直接把「2027 全年不涨价」做成公开承诺</strong>。<br><br>
+        <strong>对我方最要紧的是自己这一栏：checkraka 1/3 快照显示 X9 已到 2,539,000–2,799,000（12 月 2,399,000 起），而 G6 起价 1,189,000、L03 899,000 未变；同时 1/1–1/2 泰媒价格文里没有 XPENG 条目。</strong>这意味着「12/31 锁价」这张唯一还在手里的确定性牌，在公告确认之前不能再用。<br><br>
+        <strong>正面信号：</strong>① Tesla Standard RWD 涨至 1,669,000，是 L05（1,199,000）/ G6（1,189,000）的 1.4 倍，90–120 万带的性价比叙事由第三方价格表坐实；② BYD 泰产也涨，「泰产 = 便宜」的话术失效，客户重新回到配置与形态比较；③ GAC / JAECOO 只回收 2–5 万，说明低价带对手也不打算打价格战，「上半场比谁便宜、下半场比谁还在」这条判断仍成立；④ 1–11 月 6,079 辆、品牌第 21，与 ZEEKR 只差 288 辆；⑤ 车展 2,293 张订单 ≈ 11 月注册 636 辆的 3.6 倍，需求端由第三方数据坐实；⑥ 泰国法人已注册（2026/11/16）、清迈 500 辆、全球 Q3 118,390 辆三张「长期在」的牌仍有效。<br><br>
+        <strong>风险点：</strong>① <u>1 月官方价未确认，X9 在 checkraka 已上移 14 万起</u>——口径不统一会直接撕裂销售话术；② 「全年不涨价」被 Leapmotor 抢做成承诺，我方「锁价」不再是差异化；③ 无本地生产（Leapmotor 2027 年中就委托代工、LP 注册资本已 1,000 百万铢），2027 与 CKD 对手不在同一税基；④ 无可公开引用的安全星级；⑤ 1 月中旬「12 月注册 vs 车展 2,293 张订单」对照风险；⑥ 配件等待与泰语 UI 是持续的负面来源；⑦ L05（1,199,000）与 G6（1,189,000）同价重叠未分线；⑧ 2027 Q1 PHEV 密集上新（WEY V9X、M9 DM-i、Santa Fe HEV），130–170 万带我方只有纯电；⑨ VOYAH DREAM 已交付 + 东风/AAS 在泰组装在路上，X9 的「细分唯一」叙事实质结束。
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="footer">数据截至 2027-01-03（曼谷时间）｜<strong>今日（1/3）新增：checkraka 快照 XPENG X9 2,539,000 / 2,599,000 / 2,799,000、G6 1,189,000–1,489,000、L03 899,000（checkraka.com/car/xpeng，1/3 抓取）｜1/1–1/2 新增（全部正文级）：Tesla Model 3 1,669,000–3,039,000（autolifethailand.tv/official-price-tesla-model-3-thailand-2027/，1/1）、Tesla Model Y 2,489,000–2,899,000（.../official-price-tesla-model-y-suv-ev-thailand-2027/，1/1）、BYD ATTO 3 669,900–769,900（.../official-price-byd-atto-3-jan-2027/，1/1）、BYD Dolphin 509,900–599,900（.../official-price-byd-dolphin-jan-2027/，1/1）、GAC AION V 500 Premium 769,900（.../official-price-gac-aion-v-500-premium-jan-2027/，1/2）、AION UT 519,900–619,900、AION i60 929,900、JAECOO 6T REEV 899,900–999,900（.../official-price-jaecoo-6t-reev-jan-2027/，1/2）、Leapmotor 2027 全年不涨价 / 目标 10,000 辆 / 注册资本 1,000 百万铢（.../exclusive-interview-business-plan-leapmotor-in-thailand-2027/，1/2）｜Headlight 1/1：Tesla Model 3 / Model Y L 官方价、美国 Connected Vehicle Security Act 2026（至 2042 年）、Tesla Cybercab 交付｜汇率：open.er-api.com 2027-01-03 快照（USD/CNY 6.6795 / USD/THB 34.0724 / THB/CNY 0.196039），基准 12/30（6.682196 / 33.985410 / 0.196620）</strong><br>
+    沿用条目（正文级）：FTI 11 月批发 59,763 辆 +17.08%、BEV 17,794（29.77%、+68.38%）（autolifethailand.tv/sale-report-nov-2026/，12/23）、1–11 月注册 659,237 辆 / BEV 201,624 辆（car250.com/new-11-2026-11-1.html，12/9）、总理 8 个月政绩本地件 10%→55%（12/27）、Voyah Dream 官方价 2,590,000–2,990,000、Motor Expo 94,871 辆 / XPENG 2,293 第 15（car250.com/motor-expo-2026-13.html，12/14）、换新补贴口径（12/22）<br>
+    本报告仅采信已取得文章级来源的数据；checkraka 快照属价格库比对、非厂商公告，已标注待核验；标题级/预判类信息已逐条标注｜生成：Hermes Agent 日报任务
+</div>
+
+</div>
+</body>
+</html>
